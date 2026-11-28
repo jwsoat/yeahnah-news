@@ -1,0 +1,56 @@
+{
+  "slug": "2026-11-29",
+  "date": "2026-11-29",
+  "edition": "Issue 054: The All Blacks turn a record hiding into a 26-8 laugh, Labour talks Hipkins out of resigning at the last minute, and Rocket Lab makes a paddock on the East Cape the busiest little rocket pad in the galaxy",
+  "tagline": "Your 3-minute Sunday reset: rugby's fastest redemption arc in living memory, a resignation that went missing somewhere between the lift and the podium, and a Japanese satellite taking the scenic route off a Mahia launch pad.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "All Blacks blow the Twickenham demons away: 26-8 demolition of England, a week after a record hiding",
+      "summary": "The All Blacks thrashed England 26-8 at Twickenham in the Nations Championship third-place playoff, putting 26 unanswered points on the same opponents who had handed them a record 37-12 defeat at the same venue just seven days earlier.",
+      "body": [
+        { "kind": "lead", "text": "A week after the worst professional-era defeat in their history, the All Blacks turned up at the same rainswept Twickenham and demolished England 26-8 in the Nations Championship third-place playoff. Under steady southwest-London rain they scored 26 unanswered points - a try to Wallace Sititi inside the opening quarter and another to Man of the Match Cam Roigard - while recalled fly-half Richie Mo'unga landed all six of his kicks (two conversions and four penalties) for a 16-point haul. England's only replies were Henry Slade's early penalty and a late Jamie George try. The result sealed third place in the inaugural cross-hemisphere Nations Championship and a measure of revenge for the All Blacks' record 37-12 loss to the same opposition exactly seven days earlier." },
+        { "kind": "banter", "text": "Rugby, everybody: one week you cop the worst beating of your modern life from a team that has your number, and seven days later you score 26 unanswered points against that exact same team at the exact same venue. There is no more convincing argument that professional sport is just a mood. 26 unanswered points is code for we remembered we are, in fact, quite good at this, and Dave Rennie gets to walk off the plane and pretend the last fortnight of scathing headlines were about somebody else entirely. Richie Mo'unga, meanwhile, struts around with a 16-point haul that includes a kick landed in rain that looked like the Thames having a cry. Whatever was wrong last week, the cure was clearly a calendar. Book them in for another game next Saturday and see what they are feeling like." },
+        { "kind": "fact", "text": "RNZ (28 Nov 2026, Revenge for ruthless All Blacks as they demolish England), 1News (29 Nov 2026, Rejuvenated All Blacks rebound with statement win over England) and Sky Sports (28 Nov 2026 match report): the All Blacks beat England 26-8 at Twickenham in the Nations Championship third-place playoff on Saturday 28 November (Sunday NZ time). Scoring: New Zealand tries to Wallace Sititi (17) and Cam Roigard (46 - named Man of the Match), with Richie Mo'unga converting both and kicking four penalties (41, 43, 54, 66); England scored a Henry Slade penalty (3) and a Jamie George try (75). New Zealand scored 26 unanswered points between Sititi's opener and England's late try, sealed third place in the inaugural Nations Championship, and avenged the record 37-12 defeat to England at the same venue seven days earlier." }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "politics",
+      "headline": "Hipkins was set to resign on Friday - then four of his own MPs talked him out of it at the last minute",
+      "summary": "Labour leader Chris Hipkins had planned to announce his resignation at his Friday press conference once the final election result showed no path to power, but four caucus colleagues convinced him to stay; he now says he will decide on his future once a government is formed.",
+      "body": [
+        { "kind": "lead", "text": "Labour leader Chris Hipkins was talked out of announcing his resignation at the last minute on Friday, after the official election result confirmed his party had no path to government. Stuff reports he had planned to step down at his post-result press conference, but four MPs persuaded him to hang in. Instead, flanked by deputy Carmel Sepuloni and finance spokesperson Barbara Edmonds, Hipkins told reporters he would make decisions on his future once it is clear a new government has been formed and we have had a chance to regroup as the Labour team. Labour had gone into Friday hopeful after learning two seats - Hamilton East and Wairarapa - had flipped its way, but the final count still left no pathway to power, and the party saw its best party-vote showing (29.9%) fail to translate into government. Under Labour's rules the caucus has three months from the election to hold a leadership vote." },
+        { "kind": "banter", "text": "There is a deeply relatable comedy to this: the guy who has now lost two elections in a row decides the decent thing is to fall on his sword, and by the time he reaches the lift his own colleagues are rugby-tackling him back into the office because nobody has agreed on who would replace him anyway. So the leadership vote, which the rules say must happen within three months, becomes a family meeting where everyone secretly hopes someone else volunteers. Resigning was supposed to be the easy part - it turns out in this caucus it needs a four-person intervention. Fair play to Hipkins for framing it as stability, which in political terms translates to please do not make me do a press conference about this. And somewhere, the Opportunity Party is watching four parties try to form a coalition while the opposition cannot even decide whether to keep its own leader, and ordering more dental work." },
+        { "kind": "fact", "text": "Stuff (29 Nov 2026, Chris Hipkins planned to resign on Friday - four MPs talked him out of it at the last minute), NZ Herald (28 Nov 2026, Chris Hipkins talked out of resigning by MPs), The Post / Sunday Star-Times (28 Nov 2026, Chris Hipkins colleagues asked him to stay on as Labour leader) and RNZ (27 Nov 2026, Labour leader Chris Hipkins will decide on leadership after government formed): Hipkins planned to announce his resignation at his Friday press conference after the official result left Labour with no path to power; four Labour MPs convinced him not to. He publicly said he would decide on his future as leader once it is clear a new government has been formed and we have had a chance to regroup as the Labour team. Labour won the largest party-vote share at 29.9% but could not form a government; the forensic count had flipped Hamilton East and Wairarapa to Labour. Labour Party rules require a leadership vote within three months of the election. Deputy Carmel Sepuloni said she backs Hipkins 100 percent and dismissed leadership questions as hypotheticals." }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "tech",
+      "headline": "Rocket Lab fires its 101st Electron into orbit and quietly locks in the world's small-rocket record",
+      "summary": "Rocket Lab launched its 101st Electron rocket - the Night Owls Never Sleep mission - from Mahia at 1.15pm, its 22nd launch of 2026, extending its record as the world's most-launched small-lift orbital rocket while carrying a radar satellite for Japanese operator Synspective.",
+      "body": [
+        { "kind": "lead", "text": "Rocket Lab launched its 101st Electron rocket on Friday, the Night Owls Never Sleep mission going up from Launch Complex 1 at Mahia at 1.15pm, carrying a synthetic aperture radar (SAR) satellite for Japanese operator Synspective. It was Rocket Lab's 22nd launch of 2026, extending Electron's lead as the world's most frequently launched small-lift orbital rocket. The flight comes off the back of the company's record 20-launch deal with Synspective signed in September - the largest commercial contract for Electron to date - which makes Synspective Rocket Lab's biggest launch customer with 47 total missions booked and 33 dedicated launches still on the manifest through to 2031." },
+        { "kind": "banter", "text": "Somewhere out past Mahia, a small town on the East Cape now has a weekend routine that involves the world's most reliable small rocket leaving the paddock, and nobody bothers to act surprised anymore. There is something quietly magnificent about Japan's biggest radar-satellite builder sending its hardware to New Zealand because the most dependable way to get something into orbit is apparently a machine assembled in a shed by a beach. And Night Owls Never Sleep is exactly the kind of mission name a teenager writes on their bedroom door and then has to actually live up to. If you squint, Rocket Lab has turned space madness into the dullest, most reliable job on the planet - 101 launches and counting, and the locals just nod at the fireball going up on schedule like it is the afternoon bus." },
+        { "kind": "fact", "text": "Rocket Lab press release (27 Nov 2026, MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission) and Stuff/ThreeNews coverage: the Night Owls Never Sleep mission launched from Rocket Lab Launch Complex 1 in New Zealand at 1.15pm, carrying an SAR satellite for Synspective. It was Rocket Lab's 22nd launch of 2026 and 101st Electron mission overall, extending Electron's lead as the world's most frequently launched small-lift orbital rocket. Synspective is Rocket Lab's largest launch customer with 47 total missions booked following a record 20-launch deal signed in September 2026 (the largest commercial contract for Electron to date); 33 dedicated missions remain on the manifest to be launched through 2031." }
+      ]
+    }
+  ],
+  "affiliate_cta": { "enabled": false, "headline": "", "body": "", "disclosure": "", "items": [] },
+  "meta": {
+    "sources": [
+      "RNZ (28 Nov 2026, Revenge for ruthless All Blacks as they demolish England)",
+      "1News (29 Nov 2026, Rejuvenated All Blacks rebound with statement win over England)",
+      "Sky Sports (28 Nov 2026, England 8-26 New Zealand match report)",
+      "Stuff (29 Nov 2026, Chris Hipkins planned to resign on Friday - four MPs talked him out of it at the last minute)",
+      "NZ Herald (28 Nov 2026, Chris Hipkins talked out of resigning by MPs)",
+      "The Post / Sunday Star-Times (28 Nov 2026, Hipkins colleagues asked him to stay on as Labour leader)",
+      "RNZ (27 Nov 2026, Labour leader Chris Hipkins will decide on leadership after government formed)",
+      "Rocket Lab press release (27 Nov 2026, MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission)"
+    ],
+    "qa_verified": true
+  }
+}
