@@ -1,0 +1,91 @@
+{
+  "slug": "2026-11-30",
+  "date": "2026-11-30",
+  "edition": "Issue 055: Luxon sits down with the party he ruled out, house prices fall the second-furthest on Earth, and a piece of polystyrene nearly decides a Grand Prix",
+  "tagline": "Your 3-minute Monday reset: four parties begin the slowest speed-dating on Parliament's calendar, the housing market does the one thing it never does (goes backwards, politely), and Liam Lawson wins 'best of the rest' without a trophy, after a teammate tangle.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "politics",
+      "headline": "Coalition talks begin for real: Luxon has his first sit-down with Opportunity - the party he spent the campaign ruling out",
+      "summary": "National's Christopher Luxon met Opportunity leader Qiulae Wong on Sunday in the first confirmed leader-to-leader meeting since official results left neither bloc with a majority, as the four-party scramble to form a government gets underway - with Luxon ruling out the Greens, Seymour pushing for one big four-party deal, and no government likely before the new year.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "National's Christopher Luxon met Opportunity leader Qiulae Wong on Sunday, in the first confirmed leader-to-leader meeting since the official election result was declared on Friday. Luxon's office described the sit-down as 'constructive' - though there is no word on where it happened or how long it ran. Over the weekend, National's chief of staff also spoke separately with his ACT and New Zealand First counterparts, the behind-the-scenes diplomacy that precedes the leaders being seen in a room together. The maths driving it all: National (40 seats), ACT (13) and NZ First (12) hold 65 seats in the 130-seat Parliament and need the seven held by newcomer party Opportunity to reach the 66 required to govern. David Seymour says he is hopeful of a single four-party deal and wants a leader-to-leader with Luxon this week, while Luxon has ruled out talking to the Greens - even as Green MPs say the door is open if values aligned ('my phone is always on'). With a fourth party at the table, several leaders have signalled the government likely won't be formed until the new year."
+        },
+        {
+          "kind": "banter",
+          "text": "Coalition season is the only speed-dating event in the country where nobody admits they showed up. The comedy writes itself: a leader who spent months pronouncing a party impossible to work with now needs those exact seven seats so badly his office calls a meeting with them 'constructive', which is diplomatic for 'please don't make me revisit the things I said in October'. The Greens are out here holding the door open with their phone literally on, and Luxon is pretending he can't see them waving. Winston Peters has yet to speak to media at all, which is how you know he has already won. Meanwhile the chiefs of staff talk to the chiefs of staff first so no party leader has to experience the humiliation of asking for help in person - the entire New Zealand government will effectively be assembled the way teenagers send their mates to ask out their crush."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (30 Nov 2026, Election live updates: Talks between National, ACT, NZ First and Opportunity begin; National, Opportunity leaders meet with government hanging in balance), NZ Herald (29 Nov 2026, Election 2026: Coalition negotiations begin after results revealed; 30 Nov 2026, 'My phone is always on': Green Party leaves door open for working with National) and AP (27 Nov 2026, final count gives neither bloc a majority): the official result gave National 40, ACT 13 and NZ First 12 (right bloc 65), Labour 36, Greens 17 and Te Pati Maori 5 (left bloc 58) and Opportunity 7 in a 130-seat Parliament; 66 seats are needed to govern. Luxon met Wong on Sunday - the first confirmed leader-to-leader meeting since Friday's official result - and Luxon's office called it 'constructive'. National's chief of staff spoke with his ACT and NZ First counterparts over the weekend. Luxon has said National will not be talking to the Greens; Green leadership has left the door open to working with National if values aligned. Seymour is hopeful of a single four-party deal and wants a leader-to-leader with Luxon this week. In 2023 the three-party talks took about three weeks from the final result; with a fourth party at the table, leaders have indicated a government may not form until 2027."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "finance",
+      "headline": "New Zealand's house price fall is the second-biggest on Earth - and affordability just hit its best level since 2014",
+      "summary": "Federal Reserve Bank of Dallas data collated by economist Shamubeel Eaqub shows only Canada has seen a sharper house price fall from the recent peak, with New Zealand prices down about 17 percent - while the same data shows prices now sit at around six times average household income, the best affordability since around 2014.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand's housing market has recorded one of the largest price falls in the world over the past few years, according to Federal Reserve Bank of Dallas data collated by Simplicity chief economist Shamubeel Eaqub and reported by RNZ. Only Canada had a sharper decline from the most recent peak - Canadian prices are down more than 20 percent from early 2022, while New Zealand's are down about 17 percent overall, with Auckland and Wellington down further still. Eaqub frames the improvement in house price-to-income affordability as probably the most significant since the Second World War and the 1970s oil crisis, with prices now around six times average household income - the best since about 2014. The Dallas data covered 83 housing corrections internationally, in which New Zealand ranked 19th steepest. Cotality head of research Nick Goodall said the numbers show how artificial the recent peak was, with mortgage affordability now below long-term averages - roughly 40 percent of income to service a mortgage here versus about 50 percent in Australia - and he does not expect prices to shoot back up; growth, he says, should track income growth."
+        },
+        {
+          "kind": "banter",
+          "text": "The property market has finally done the only thing it has refused to do for thirty years, which is go backwards, and it went so hard the whole world took notes. New Zealand is now the second-biggest property deflation story on the planet, which is a bit like winning silver at the 'we all bought at the top' championships - a proud moment nobody is putting on the mantelpiece. The truly galling part for everyone who bought at the peak: the fix for the housing crisis apparently wasn't policy, it was just incomes growing and prices flatlining for five years, the housing market equivalent of a toddler finally sitting still because they got bored. And before anyone orders the commemorative mug, the good news is still a house that costs six times what a household earns - better than it was, still roughly five times too many."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (30 Nov 2026, New Zealand's house price fall second-biggest internationally): Federal Reserve Bank of Dallas data collated by Simplicity chief economist Shamubeel Eaqub showed only Canada had a sharper decline in prices from the most recent peak (Canada down more than 20 percent from early 2022; New Zealand down about 17 percent overall, with Auckland and Wellington down further). Eaqub said NZ house prices are now around six times the average household income - the best house price-to-income affordability since around 2014 and probably the most significant improvement since the era of the Second World War and the 1970s oil crisis. The Dallas data showed 83 housing corrections, with New Zealand ranked 19th steepest. Cotality head of research Nick Goodall said mortgage affordability was below long-term averages - about 40 percent of income required to service a mortgage in New Zealand versus about 50 percent in Australia - and that he did not expect prices to increase quickly once they begin picking up."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "sport",
+      "headline": "Kimi Antonelli wins in Qatar by 31 seconds - and Liam Lawson banks 'best of the rest' after bumping wheels with his own teammate",
+      "summary": "Newly crowned F1 world champion Kimi Antonelli won the Qatar Grand Prix, his 10th win of the season, after teammate George Russell's victory bid was sabotaged by polystyrene debris stuck in his front wing, while Kiwi Liam Lawson's ninth place guaranteed him 'best of the rest' in the standings - the same night he apologised for a first-lap clash with teammate Arvid Lindblad.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Newly crowned world champion Kimi Antonelli won the Qatar Grand Prix on Monday (NZ time), taking his 10th win of the season by 31.4 seconds over Mercedes teammate George Russell, who started from pole and led until a piece of polystyrene debris lodged behind his front wing cost him about 10 seconds at his second pit stop while the crew tried to clear it. Antonelli even asked over the radio whether he should let Russell past for the win, and was told the gap was too great. McLaren's Oscar Piastri was third, Max Verstappen fourth - locking in overall runner-up for the season - with Lando Norris fifth, Lewis Hamilton sixth and Charles Leclerc seventh. Kiwi Liam Lawson finished ninth for Racing Bulls, his 16th top-10 finish of the season, taking him to 91 points - 39 clear of Alpine's Pierre Gasly with one race left - which mathematically guarantees him 'best of the rest' behind the top teams. It was not spotless: Lawson banged wheels with Racing Bulls teammate Arvid Lindblad at turn three on the opening lap, ruining Lindblad's race - he retired on lap 12 with a hydraulic issue - and Lawson apologised afterwards."
+        },
+        {
+          "kind": "banter",
+          "text": "F1 is the only workplace where you can have a public fight with your own colleague, say sorry, and still clock off as employee of the month. Recapping the physics of Sunday night: a Grand Prix decided by a piece of packaging foam. Polystyrene - the stuff that lives in your recycling bin for 500 years - beat a Formula 1 team for long enough that the world champion was asked over the radio whether he should let his teammate win, the F1 equivalent of a 20-year-old asking to leave the table before dessert. Russell, on pole, beaten by rubbish; the Mercedes crew lost a lap to bin day. And Liam Lawson, who spent the evening bouncing off his own teammate's wheel, apologising, then grinding out a ninth place that nobody can take from him, walks away certified 'best of the rest' with 91 points - proof you can win an award without winning anything, which is basically the professional dream."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (30 Nov 2026, via Reuters, Formula 1 champion Kimi Antonelli wins in Qatar as debris dashes Russell's hopes), NZ Herald (29 Nov 2026, Formula 1 result: Liam Lawson claims best of the rest title after points finish in Qatar Grand Prix), Formula1.com race report (29 Nov 2026) and Stuff (30 Nov 2026, Kimi Antonelli leads Mercedes one-two in Qatar as Liam Lawson finishes ninth): Antonelli won the Qatar Grand Prix by 31.4s from Russell, with Piastri third, Verstappen fourth, Norris fifth, Hamilton sixth, Leclerc seventh and Lawson ninth. Russell started from pole but a piece of polystyrene debris behind his front wing caused a slow second pit stop costing roughly 10 seconds. Antonelli - confirmed 2026 world champion - took his 10th win of the season and Verstappen guaranteed overall runner-up. Lawson's ninth place was his 16th top-10 finish of 2026, taking him to 91 points, 39 clear of Alpine's Pierre Gasly with the Abu Dhabi finale remaining, which guarantees him 'best of the rest'. Lawson made first-lap contact with teammate Arvid Lindblad at turn three; Lindblad dropped to the back and retired on lap 12 with a hydraulic issue, and Lawson apologised to media afterwards."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (30 Nov 2026, Election live updates: Talks between National, ACT, NZ First and Opportunity begin)",
+      "RNZ (30 Nov 2026, National, Opportunity leaders meet with government hanging in balance)",
+      "NZ Herald (29 Nov 2026, Election 2026: Coalition negotiations begin after results revealed)",
+      "NZ Herald (30 Nov 2026, 'My phone is always on': Green Party leaves door open for working with National)",
+      "AP (27 Nov 2026, Final count in New Zealand's election gives neither right nor left bloc enough seats for a majority)",
+      "RNZ (30 Nov 2026, New Zealand's house price fall second-biggest internationally)",
+      "RNZ (30 Nov 2026, via Reuters, Formula 1 champion Kimi Antonelli wins in Qatar as debris dashes Russell's hopes)",
+      "NZ Herald (29 Nov 2026, Formula 1 result: Liam Lawson claims best of the rest title after points finish in Qatar Grand Prix)",
+      "Formula1.com (29 Nov 2026, Antonelli wins Qatar Grand Prix as car damage denies Russell a shot at victory)",
+      "Stuff (30 Nov 2026, Kimi Antonelli leads Mercedes one-two in Qatar as Liam Lawson finishes ninth)"
+    ],
+    "qa_verified": true
+  }
+}
