@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-02",
+  "date": "2026-12-02",
+  "edition": "Issue 056: Oxford crowns a word for AI slop, cinema's greatest Cockney signs off at 93, and the Kiwi Christmas is officially bought on credit",
+  "tagline": "Your 3-minute Wednesday reset: the dictionary finds a name for the garbage the internet is drowning in, Sir Michael Caine calls time at 93 having charmed his way through the class system, and the surveys confirm the festive season is now funded by card, afterpay and hope.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "tech",
+      "headline": "'Slopaganda' is Oxford's word of the year - a fitting name for the AI flood everyone is drowning in",
+      "summary": "Oxford University Press has named 'slopaganda' its word of the year, chosen ahead of 'doomerism', 'microdrama' and 'post-literate' to capture the flood of low-quality, AI-generated and emotion-manipulating content spreading through social media - with Oxford Languages' president warning we are 'drowning in a sea of online content that feels increasingly desperate for our attention'.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Oxford University Press has named 'slopaganda' its word of the year - a mash-up of 'slop' and 'propaganda' chosen to capture the flood of low-quality, AI-generated content spreading through social media. The announcement came on Tuesday 1 December, after Oxford's editors reviewed word usage, commentary and the results of a public vote. Oxford Languages president Casper Grathwohl said we are 'drowning in a sea of online content that feels increasingly desperate for our attention', much of it AI-generated and designed not just to chase clicks but to manipulate our feelings - pointing to absurd AI-generated images, such as his example of Canada geese with human hands toting machine guns marching on Lake Ontario, engineered to provoke gut reactions. 'Slopaganda' beat 'doomerism', 'microdrama' and 'post-literate', and lands months after Cambridge Dictionary picked 'human' as its word of the year over the growing need to tell human-made products from machine-made ones."
+        },
+        {
+          "kind": "banter",
+          "text": "Oxford's shortlist was essentially the dictionary reading the group chat back to us: 'slopaganda' won, while 'doomerism', 'microdrama' and 'post-literate' were the runners-up - a word for the fake stuff, a word for the mood it gives you, and a word for what it apparently now takes to enjoy anything on the internet. The dictionary's own example of the phenomenon - Canada geese with human hands toting machine guns on Lake Ontario - is so unhinged it doubles as proof of the concept, because at this point nobody can tell whether that's a real photo, a joke, or eleven robots' coordinated fever dream. And here's the true 2026 punchline: Cambridge's word of the year is 'human', meaning the world's dictionaries now have to hold a vote to name the rarest thing on the internet. The geese did not comment, which, frankly, made them the most trustworthy content of the year."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff (1 Dec 2026, 'Slopaganda' is Oxford's word of the year, reflecting concern about the flood of AI-generated content, via AP/OUP): Oxford University Press announced 'slopaganda' as its word of the year on Tuesday 1 December, selected through analysis of word usage, a review of commentary and a public vote, ahead of 'doomerism', 'microdrama' and 'post-literate'. Oxford Languages president Casper Grathwohl said: 'We are drowning in a sea of online content that feels increasingly desperate for our attention. Much of it is now AI-generated, motivated not just by dollars for clicks, but also to sway our opinions through manipulating our feelings.' He described slopaganda as often depicting 'absurd images that elicit deep-rooted reactions meant to influence our underlying views - think Canada geese with human hands toting machine guns marching on Lake Ontario.' Cambridge Dictionary named 'human' its word of the year in November, highlighting the growing need to distinguish human-made products from machine-made ones."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "entertainment",
+      "headline": "Sir Michael Caine, the Cockney who conquered cinema, dies at 93",
+      "summary": "Oscar-winning British actor Sir Michael Caine has died at his home in London at 93, surrounded by family, according to a family statement - closing the book on a career that began in the slums of London and made him the star of Alfie, The Italian Job and The Ipcress File.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Oscar-winning British actor Sir Michael Caine has died at his home in London at the age of 93, US media is reporting. A family statement, quoted by several outlets, said Caine died peacefully on Tuesday (local time) 'as he would have wished - at home, surrounded by his family: his beloved wife Shakira, his children and grandchildren, all of whom he loved so very much'. Caine, star of classic films including Alfie, The Italian Job and The Ipcress File, is described by RNZ as 'a superstar from the slums of London who smashed through the British class system with a laconic charm that electrified the 1960s social revolution'."
+        },
+        {
+          "kind": "banter",
+          "text": "A sad one to open the entertainment page with, so let's do what Caine would have wanted and focus on the audacity of the whole thing. A kid from the slums of London walks into an industry that told him his accent was wrong and he'd never make it, and walks out as the man who made 'you were only supposed to blow the bloody doors off' one of the most quoted sentences in British history. The class system spent decades telling people like him to stay in their lane; he spent 93 years driving the getaway car through it. 'Not a lot of people know that' - his famous catchphrase - was delivered by a man who knew exactly what it was worth, and the punchline was that he was right: Alfie, The Italian Job, The Ipcress File, three generations' worth of cool, all the same bloke. Not many people could do that. He did, and he knew it."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (2 Dec 2026, Oscar-winner Michael Caine dead at 93, via AFP) and NZ Herald (2 Dec 2026, Sir Michael Caine, legendary star of screen, dies at 93): Caine died at his home in London on Tuesday 1 December at the age of 93. A family statement reported by several outlets said he died peacefully 'as he would have wished', at home and surrounded by his wife Shakira, his children and his grandchildren. Caine was Oscar-winning and starred in classic films including Alfie, The Italian Job and The Ipcress File. RNZ's obituary describes him as 'a superstar from the slums of London who smashed through the British class system with a laconic charm that electrified the 1960s social revolution.'"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "finance",
+      "headline": "Christmas crunch: nearly a third of Kiwis are cutting festive spend while almost half reach for the credit card",
+      "summary": "Westpac NZ research of more than 530 New Zealanders found 32% will spend less this Christmas than last year - with 37% of households feeling financially worse off than 12 months ago - while a separate Afterpay survey suggests 44% of Christmas shoppers will use credit cards and 18% buy-now-pay-later.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Nearly a third of Kiwis are planning to spend less this Christmas as households fight rising costs, according to Westpac NZ research - which also found 37% of households feel financially worse off than 12 months ago, against just 13% who feel better off. Fresh figures from buy-now-pay-later provider Afterpay suggest almost half of Christmas shoppers (44%) will be reaching for credit cards this year, with 18% planning to use BNPL services. The squeeze is changing summer too: 40% of Kiwis say higher fuel costs have changed their holiday travel plans - 17% are not travelling this year when they normally would - with the price of unleaded 91 up more than 22% a litre since the start of the Iran war, according to fuel tracking app Gaspy. Westpac NZ's Sarah Hearn said people still want to enjoy Christmas and summer but are 'much more deliberate about what they spend and what they're prepared to go into debt for'."
+        },
+        {
+          "kind": "banter",
+          "text": "The festive paradox, brought to you by the surveys: 32% of us are cutting this year's Christmas spend, and yet almost half of us expect to put it on the card. That's not hypocrisy - that's the cost-of-living squeeze wearing a Santa hat, determined to give the family one genuinely good day and fully aware that January is going to invoice us for it. Throw in petrol up more than 22% a litre since the Iran war began, and an entire generation of summer road trips has quietly become a spreadsheet. The one bright spot: 46% of the country plans to keep Christmas under 500 bucks, which is either heartbreaking or the most disciplined budgeting we've seen in a decade, depending entirely on how the month is going. And the 'golden rule' from the buy-now-pay-later people - only commit to repayments you can comfortably meet - is definitely advice. From a company whose entire business model is lending you the money."
+        },
+        {
+          "kind": "fact",
+          "text": "NZ Herald (2 Dec 2026, Christmas crunch: Kiwis rein in spending; almost half reaching for their credit cards): Westpac NZ research surveying more than 530 New Zealanders found 32% said their household would spend less this holiday season than last year, 44% about the same and 17% more; 37% said they feel financially worse off than 12 months ago, while 13% said they were better off. The research found 40% have changed summer holiday travel plans because of higher fuel costs - 17% not travelling this year when they normally would, 16% travelling closer to home, and 15% travelling as planned but cutting other spending. Fuel tracking app Gaspy recorded unleaded 91 up more than 22% a litre since the start of the Iran war. A separate Afterpay survey of more than 1000 shoppers found 44% of Christmas shoppers plan to use credit cards, 68% debit/Eftpos and 18% buy-now-pay-later; 46% expect to spend less than $500, 20% between $500 and $999, and 11% $2000 or more."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "Stuff (1 Dec 2026, 'Slopaganda' is Oxford's word of the year, reflecting concern about the flood of AI-generated content)",
+      "RNZ (2 Dec 2026, Oscar-winner Michael Caine dead at 93)",
+      "NZ Herald (2 Dec 2026, Sir Michael Caine, legendary star of screen, dies at 93)",
+      "NZ Herald (2 Dec 2026, Christmas crunch: Kiwis rein in spending; almost half reaching for their credit cards)"
+    ],
+    "qa_verified": true
+  }
+}
