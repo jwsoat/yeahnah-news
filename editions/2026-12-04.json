@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-04",
+  "date": "2026-12-04",
+  "edition": "Issue 058: A trillion-dollar CEO can't find his own chips, 'Sensible Santa' does the Christmas maths, and two Kiwis keep escaping a bunker",
+  "tagline": "Your 3-minute Friday reset: a billionaire gets grilled in Congress about chips of several kinds, Christmas gets sensible, and the Kiwi golfers are making a habit of the impossible shot.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "tech",
+      "headline": "Nvidia boss Jensen Huang grilled by US senators: 'You lied to the public and you lied to investors'",
+      "summary": "Nvidia chief executive Jensen Huang faced his first-ever public congressional hearing, questioned by US senators over his affair with a woman officials allege is a Chinese intelligence operative and over whether the company's prized AI chips are reaching China - with one senator telling him he had 'lied to the public and lied to investors.'",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "For the first time in his career, Nvidia chief executive Jensen Huang has faced a public congressional hearing, appearing before the US Senate Banking Committee on Thursday (Friday NZT) over his affair with a woman US officials allege is a Chinese intelligence operative, and over whether the company's prized AI chips are ending up in China. Huang publicly acknowledged the affair, saying he did not believe he had shared sensitive information and did not know her to be a Chinese spy (China denies the allegations). In a new revelation, he told senators he believed computers containing Nvidia chips were being smuggled to China, but reiterated that Nvidia had not knowingly sold restricted chips to customers it believed would divert them. Democrat Elizabeth Warren opened with: 'The main questions here are not about who Mr Huang slept with. The main questions are how Mr Huang spent years boosting the profits of his company by putting America's national security at risk,' and later told him he had 'lied to the public and you lied to investors.' Huang had resigned after the affair was revealed, before being reinstated by the company's board at the urging of US President Donald Trump."
+        },
+        {
+          "kind": "banter",
+          "text": "Let's hold the weirdest detail up to the light: a man who runs a company worth more than the GDP of most countries spent part of his hearing explaining he didn't know his own chips were being smuggled - and the word he had used for such claims was 'fake news.' Turns out the fake part was his confidence. There is a very specific kind of billionaire who is only surprised by the news after a room full of senators has read it back to him from the Congressional Record, and watching a $3.6-trillion empire run on founder instinct meet a concept as quaint as 'export controls' was not on the bingo card. Even by tech-CEO standards, having your love life become a bipartisan committee talking point is a rough week - though the real kicker was the chair telling the room, 'I don't care how rich you are,' which for this particular witness was presumably the first time anyone had ever said that out loud."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ / Reuters (4 Dec 2026, 'US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks'): Jensen Huang testified before the US Senate Banking Committee on Thursday 3 December 2026 in his first-ever public congressional hearing, over his affair with Alice Huang (a former Megaspeed executive US officials allege has links to Chinese intelligence - an allegation China denies) and over whether Nvidia chips reached China. Huang publicly acknowledged the affair and said he believed computers containing Nvidia chips were being smuggled to China, while reiterating that Nvidia had not knowingly sold restricted chips to customers it believed would divert them. Senator Elizabeth Warren said Huang had 'lied to the public and you lied to investors.' Huang resigned after the affair became public and was reinstated at the urging of US President Donald Trump, whose administration assured the board he had not compromised national security. Committee chair Tim Scott directed Nvidia to preserve all relevant records."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "finance",
+      "headline": "'The year of Sensible Santa': a third of Kiwis plan to spend less this Christmas",
+      "summary": "One in three New Zealanders plans to spend less this Christmas than last year, and 40 percent have changed their holiday travel plans because of higher fuel prices, according to new Westpac research that dubs the festive season 'the year of Sensible Santa.'",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New research from Westpac shows a cost-of-living squeeze is changing how New Zealanders approach Christmas. A nationally representative survey found one-third of people plan to spend less this Christmas than last year, and 40 percent have changed their summer holiday travel plans because of higher fuel prices. About a third said avoiding new debt was a top priority, nearly a quarter have sold things they no longer need, one in five are spreading the cost with buy-now-pay-later or layby, and 14 percent have taken on extra work hours to help the budget. Westpac managing director of product, sustainability and marketing Sarah Hearn called it 'the year of Sensible Santa': 'People still want to enjoy Christmas and summer, but they're being much more deliberate about what they spend and what they're prepared to go into debt for.'"
+        },
+        {
+          "kind": "banter",
+          "text": "Sensible Santa is a lovely name for something that is really just the Christmas budget meeting you've been avoiding, and it turns out the meeting won. Forty percent of us have changed our holiday plans because of fuel prices, which means the summer road trip has officially become a spreadsheet with a wing mirror. And credit where it's due: 14 percent of people have taken on extra work to pay for presents, which is the most unshakeable proof yet that the festive spirit is real - it just comes with a timesheet. There is something quietly heroic about a nation that responds to a 19-percent petrol jump by selling its old stuff online, budgeting like an accountant, and still insisting Santa's supply chain is fine. Sensible Santa doesn't have a beard; he has a bank balance and a plan not to look at it too closely, because going into debt over a stocking filler is how 'it's the thought that counts' becomes a mortgage."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (2 Dec 2026, \"We're planning to pull back on Christmas spending, data shows\"): Westpac research found one-third of New Zealanders planned to spend less this Christmas than last year; 40 percent said they had changed their holiday travel plans because of higher fuel prices this year; a third said not taking on new debt was a top priority; almost a quarter (23 percent) sold things they no longer need; 20 percent used buy-now-pay-later or layby; and 14 percent worked extra hours or took on additional work to help the budget. Westpac NZ managing director Sarah Hearn described the season as 'the year of Sensible Santa.' Stats NZ reported annual inflation of 3.7 percent in the September 2026 quarter (above the RBNZ's 1-3 percent target range), with petrol prices up 19.1 percent year-on-year."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "sport",
+      "headline": "Two Kiwis in contention at the Australian Open - where holes are won from a bunker and a fly",
+      "summary": "Ryan Fox and Daniel Hillier sit in the mix heading into the second round of the Australian Open at Kingston Heath, with Fox at four-under after holing out twice from bunkers (once while, as he put it, 'buzzed by a fly') and Hillier inside the top 20.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Two New Zealanders are in contention heading into the second round of the Australian Open at Kingston Heath in Melbourne on Friday. Reigning Open champion Ryan Fox opened with a four-under 67, one or two shots off the pace, in the event's marquee group alongside back-to-back Masters winner Rory McIlroy and Australia's Min Woo Lee. Fox holed out from a greenside bunker at the par-4 12th - after telling broadcasters he had been 'buzzed by a fly' on his downswing and fat-righted his approach - and added another bunker hole-out on the second. Daniel Hillier, fresh from earning his PGA Tour card, sits inside the top 20 after a two-under 69. McIlroy, uneven in his opening round after an emotional recent win, was even par. The winner of the Australian Open this week earns an invitation to the 2027 Masters."
+        },
+        {
+          "kind": "banter",
+          "text": "Golf is a sport where a man can be mid-swing, get dive-bombed by a fly, fat the approach, and then hole out from the bunker anyway, and the correct takeaway is that golf is less a game of skill than a negotiation with chaos that the sand sometimes wins. Between Fox holing out from a bunker more than once, and McIlroy having to back away from a tee shot because of screeching cockatoos, Kingston Heath has confirmed it is wildlife-adjacent and fully unbothered. And the best bit: the reigning Open champion, a Kiwi, is being chirpy about all of it while one shot off the lead - which is the most Kiwi way to play golf since someone invented the pavlova. Meanwhile Hillier, fresh off his tour card, is quietly inside the top 20, because two Kiwis threatening to win the Australian Open in the same weekend is the sports story we didn't know we needed. If one of them hoists the Stonehaven Cup, 'yeah nah' becomes the official toast, and we accept it."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff / New Zealand Herald / 1News (3-4 Dec 2026, Australian Open, round one at Kingston Heath): Ryan Fox shot a four-under 67, one shot off the joint lead after round one, holing out from bunkers at the 12th and 2nd; he told broadcasters a fly buzzed his downswing on the 12th. Daniel Hillier finished the opening round at two-under. Rory McIlroy signed for an even-par 71. The Australian Open at Kingston Heath runs 3-6 December 2026 and the champion earns an invitation to the 2027 Masters. (Scores reflect the completed opening round on Thursday; round two continues Friday 4 December NZT.)"
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ / Reuters (4 Dec 2026, 'US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks')",
+      "RNZ (2 Dec 2026, \"We're planning to pull back on Christmas spending, data shows\")",
+      "Stuff / New Zealand Herald / 1News (3-4 Dec 2026, Australian Open round one, Kingston Heath)"
+    ],
+    "qa_verified": true
+  }
+}
