@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-06",
+  "date": "2026-12-06",
+  "edition": "Issue 059: A fighter who insists the opponent does not matter, a battery that turns vodka into vinegar, and a billion-dollar project whose paperwork is mostly redacted",
+  "tagline": "Your 3-minute Sunday reset: Adesanya throws the dice in Riyadh, a Canterbury lab finally finds a use for flat vodka, and the LNG terminal's key dependencies come back with one word: Nil.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Israel Adesanya's Riyadh gamble: the opponent does not matter",
+      "summary": "Israel Adesanya fights Roman Kopylov at UFC 295 in Riyadh this weekend after a late opponent swap, insisting the opponent does not matter as the 37-year-old fights with his career in the balance after four straight losses.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Israel Adesanya fights at UFC 295 in Riyadh, Saudi Arabia this weekend, with his career described by RNZ as in the balance. The 37-year-old New Zealander was scheduled to face Shara Magomedov, but Magomedov was replaced by Roman Kopylov after failing a fitness test. Adesanya is on a four-fight losing streak - his last win was against Alex Pereira in 2023, before he lost the middleweight title to Sean Strickland - and this is his first fight without long-time coach Eugene Bareman, after leaving City Kickboxing in May. The opponent does not matter, Adesanya said. We focused on what I do best in this camp and bringing that out, and I will show that. Kopylov climbed back to No.14 in the middleweight rankings after two wins this year; Adesanya carries a 24-6-0 record against Kopylov's 16-5-0."
+        },
+        {
+          "kind": "banter",
+          "text": "There is a very specific kind of confidence required to arrive at a fight, find out your opponent has been swapped days out, and shrug that the opponent does not matter. It is either elite Zen or a very public trust exercise. And Riyadh hosting the card means the whole thing has the surreal shine of money that would prefer not to be looked at too closely. But genuinely - a 37-year-old on a four-fight skid, new camp, new coach, fighting a bloke ranked three spots behind him, with his career officially in the balance - that is either the great comeback of the year or the most expensive way to find out what you are made of. We are allowed to be rooting hard for the first one, and not only because it makes for a very good Sunday. Win or lose, the man is right about one thing: the opponent really does not matter when the question in the cage is whether he has still got it."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (6 Dec 2026, Live: UFC 295 Saudi Arabia - Israel Adesanya v Roman Kopylov): Israel Adesanya (24-6-0), 37, faces Roman Kopylov (16-5-0; ranked No.14 in the UFC middleweight division, three places behind Adesanya) at UFC 295 in Riyadh. Kopylov replaced Shara Magomedov, who failed a fitness test. Adesanya is on a four-fight losing streak; his most recent win came against Alex Pereira in 2023 and he lost the middleweight title to Sean Strickland in his next bout. The fight is his first since leaving City Kickboxing in May, and his first without coach Eugene Bareman. Adesanya's quotes as reported by RNZ."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "‘Vodka to vinegar’: the Kiwi liquid battery that wants diesel dead",
+      "summary": "Canterbury company Ternary Energy has opened a lab for ‘liquid electricity’ - a rechargeable ethanol battery it says delivers power at half the cost of diesel, with the carbon kept in the tank and the ethanol turned to vinegar and back again.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "A Canterbury-based company called Ternary Energy has opened a new lab for what it calls ‘liquid electricity’ - a non-combustible, rechargeable ethanol battery its founders say can deliver power at half the cost of diesel through existing infrastructure. The system flows ethanol through electrochemical cells, extracting electricity while the ethanol becomes acetic acid - the stuff in vinegar, hence ‘vodka to vinegar’ - with oxygen from the air balancing the reaction and the same carbon atoms kept in the tank. To recharge, an electrical charge is applied to the vinegar, converting it back into ethanol. Nobody else in the world has ever achieved this before, co-founder and MacDiarmid Institute principal investigator Professor Aaron Marshall told RNZ's Nine to Noon. The co-founders also include LanzaTech founder Dr Sean Simpson and Avertana founder Sean Molloy."
+        },
+        {
+          "kind": "banter",
+          "text": "At some point science owes us an apology for not telling us sooner that the answer to the energy crisis involved that bottle of vodka at the back of the cupboard nobody could explain. It turns out the ‘drink it and regret it’ energy source had a much more productive second career in mind. ‘Vodka to vinegar’ sounds like a punchline, but the chemistry is genuinely neat: the ethanol gets drained for its electricity and demoted to vinegar, then you slap a charge on it and the vinegar earns its way back to alcohol. It is a battery with a redemption arc. The diesel industry has spent a century as the default answer to how we make power, and the challenger in 2026 is a drink - which feels almost too poetic, and honestly, we are here for it. Any technology that makes ‘the carbon stays in the tank’ a true sentence for once has already won our vote, whatever it tastes like."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ Nine to Noon (5 Dec 2026, ‘Vodka to vinegar’: Kiwi firm's liquid battery aims to ‘kill diesel’): Canterbury-based Ternary Energy has opened a new lab and says its system can deliver power at half the cost of diesel, without combustion, through existing infrastructure. Professor Aaron Marshall (principal investigator, MacDiarmid Institute, University of Canterbury) said energy is extracted electrochemically as ethanol flows through cells (a stack), producing acetic acid with oxygen from the air balancing the reaction; the same number of carbon atoms remain in the ethanol and the acetic acid, and an electrical charge converts the acetic acid back into ethanol - a feat he said nobody else in the world has ever achieved. Co-founders include LanzaTech founder Dr Sean Simpson and Avertana founder Sean Molloy. Cost and capability claims are the company's own."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "finance",
+      "headline": "The billion-dollar LNG terminal's paperwork arrived - and it was mostly blanked out",
+      "summary": "A fresh OIA response on the proposed LNG import terminal shows a strategic assessment judged to have insufficient information across all three categories, a risk rating of very high or high with the reasons redacted, and key dependencies answered with one word: Nil.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The latest Official Information Act release about New Zealand's proposed billion-dollar-plus liquified natural gas terminal suggests the paperwork is not just tight-lipped - it is practically empty. A review under Treasury found the strategic assessment had insufficient information across all three categories (defining the problem, outlining the outcomes, and unpacking the risks, constraints and dependencies), while under key dependencies the assessment answered: Nil. A separate risk assessment rated the project very high or high for various risks, with the reasoning blanked out. Most documents were withheld or heavily redacted on commercial-sensitivity or free-and-frank grounds, including a Gateway review of the project. It follows a year in which the Government quietly chose a preferred provider in October, despite earlier saying it would delay any contract until after the election, and an Ombudsman ruling that MBIE had wrongly withheld a report concluding the project was unlikely to affect average electricity prices. In a survey, the public were warmer to spending on renewable energy than on the Taranaki terminal."
+        },
+        {
+          "kind": "banter",
+          "text": "Somewhere in Wellington there is a redaction pen that has contributed more to this project than most of the public engagement, and the funniest single word in New Zealand government this year is Nil - a billion-dollar-plus energy project declaring it has no key dependencies. Dependencies: none. Risks: high, trust us. Strategic assessment: thin in all three categories. It is the paperwork equivalent of a student submitting their assignment in Wingdings and hoping for a merit. And to be clear, nobody is saying the terminal is a bad idea - we are saying the process is so opaque that ‘trust me bro’ has been filed with Treasury, and the provider was quietly picked in October anyway, after the election promise that it would not be. The Gateway review exists specifically so projects do not proceed half-cooked or take a wrong turn - and it was withheld in full, which is either a coincidence or the single most incriminating document in this saga. If the terminal does get built, we just hope the actual infrastructure lists more dependencies than the paperwork did."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (6 Dec 2026, Phil Pennington, ‘More questions than answers from blanked-out LNG response’): An OIA response released to RNZ revealed a review under Treasury stating the LNG project's strategic assessment had insufficient information across all three categories (defining the problem; outlining the outcomes; unpacking the risks, constraints and dependencies), with key dependencies answered Nil, and a risk assessment rating the project very high or high for various risks with the reasons redacted. Documents withheld in full or largely blanked out, most often on commercial-sensitivity or free-and-frank grounds, included a June Gateway review. In October 2026 the Government quietly chose a preferred provider despite earlier saying it would delay any contract until after the election. The Ombudsman previously instructed MBIE to release a withheld report concluding the project was unlikely to affect average electricity prices and that other ways to improve energy security existed. A survey found the public warmer to spending on renewable energy than on an LNG terminal in Taranaki."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (6 Dec 2026, Live: UFC 295 Saudi Arabia - Israel Adesanya v Roman Kopylov)",
+      "RNZ Nine to Noon (5 Dec 2026, Vodka to vinegar: Kiwi firm's liquid battery aims to kill diesel)",
+      "RNZ (6 Dec 2026, Phil Pennington, More questions than answers from blanked-out LNG response)"
+    ],
+    "qa_verified": true
+  }
+}
