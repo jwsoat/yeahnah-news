@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-07",
+  "date": "2026-12-07",
+  "edition": "Issue 060: A 50th title served with a 41-10 side of Australia, a final New Zealand dance for Paul Simon, and a caretaker reshuffle that made the PM the interim money man",
+  "tagline": "Your 3-minute Monday: the Black Ferns Sevens hit 50 titles with a 41-10 thumping in Cape Town, Paul Simon saves his last Aotearoa bow for March, and the caretaker government rearranges the deckchairs - acting Space Minister now included.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Fifty titles and one very loud 41-10: Black Ferns Sevens put Australia to the sword in Cape Town",
+      "summary": "The Black Ferns Sevens crushed defending champions Australia 41-10 in the Cape Town final, claiming their 50th tournament title and making it two wins from two rounds this season.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The Black Ferns Sevens have won the Cape Town round of the World Series, beating defending champions Australia 41-10 in this morning's final. It is the team's 50th sevens title, and the second straight round of the new season after the Dubai opener, putting New Zealand top of the standings. Kelsey Teneti was player of the final for the second straight tournament, scoring two tries alongside Kavanah Lene, with captain Risi Pouri-Lane crossing for a third; Australia opened the scoring through Maddison Levi and briefly threatened to make it a contest. The men's side had a quieter morning, finishing fifth after pipping Australia 17-12 in the fifth-place play-off."
+        },
+        {
+          "kind": "banter",
+          "text": "A polite reminder that it is Monday, and the national trophy cabinet is already two-thirds full before morning tea. Australia scored first, which turned out to be the sportiest way of being a generous host before the 41-point reality check arrived. Somewhere in the Black Ferns setup there is now a spreadsheet tracking exactly how many '50th' milestones are left to hit, and honestly we hope they run out of fingers. Then there was Kelsey Teneti \u2014 player of the final two tournaments running \u2014 using her post-match moment to insist everyone else should be standing on the podium with her. The 'it takes a team' speech is the sevens equivalent of a defender refusing to take a penalty, except she actually scored twice. Sport's most humble household, fifty titles deep and still passing the ball."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (7 Dec 2026, 'Black Ferns Sevens thump Australia to claim 50th tournament win'): New Zealand beat Australia 41-10 in the Cape Town SVNS final. It is the team's 50th sevens title and second straight win this season, following the Dubai opener, and leaves New Zealand top of the World Series standings. Australia opened the scoring through Maddison Levi; Kelsey Teneti (player of the final for the second consecutive tournament) and Kavanah Lene each scored twice, with captain Risi Pouri-Lane scoring a third try. Teneti's post-match quote as reported by RNZ: \u201cWe hold ourselves to a very high standard and we have amazing leaders.\u201d New Zealand's men finished fifth, beating Australia 17-12 in the fifth-place play-off after pool losses to Fiji and France."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "entertainment",
+      "headline": "Paul Simon's last dance in Aotearoa: a quiet celebration at a North Canterbury vineyard",
+      "summary": "Paul Simon has announced A Quiet Celebration \u2014 billed as his final tour of New Zealand and Australia \u2014 with Spark Arena and Waipara Winehouse on the March 2027 itinerary, pairing Seven Psalms with the Simon & Garfunkel classics.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Paul Simon has announced a 2027 tour of Australia and New Zealand that he says will be his last. A Quiet Celebration Tour opens in Auckland at Spark Arena on 25 March, before a South Island date at Waipara Winehouse in North Canterbury on 27 March, then heads to Australia including two nights at the Sydney Opera House Concert Hall. The show runs in two parts: a first half devoted to an uninterrupted performance of his 2023 album Seven Psalms, and a second half of Simon & Garfunkel classics \u2014 the half most of the audience has had bookmarked for 50-odd years."
+        },
+        {
+          "kind": "banter",
+          "text": "A legend announcing a 'final tour' is now its own genre, right up there with comeback albums and movie sequels nobody asked for, and the only thing more predictable than an eventual final-final tour is the service fee on the ticket price. So we are not going to interrogate the 'final' part too hard \u2014 we are going to enjoy the venue choices. Spark Arena, yes. Waipara Winehouse: a vineyard in North Canterbury. A quiet celebration, at a winery, for the man who wrote Bridge Over Troubled Water. The pairings are immaculate. The second half, though, is Simon & Garfunkel classics performed without the Garfunkel, which is a bit like advertising hot chips and delivering fries \u2014 delicious, but you notice the absence. And if this genuinely is the last one, someone gently remind the people pricing the tickets that 'quiet celebration' should not translate to 'quietly refinance the house.'"
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (7 Dec 2026, 'Paul Simon announces his last tour of New Zealand'): The A Quiet Celebration Tour is billed as Simon's final tour of New Zealand and Australia. NZ dates: Auckland's Spark Arena on 25 March 2027 and Waipara Winehouse in North Canterbury on 27 March 2027; the tour then moves to Australia (Sydney Opera House Concert Hall 30\u201331 March, then Adelaide, Melbourne, Brisbane and Perth in April 2027). The two-part show's first half is an uninterrupted performance of Simon's album Seven Psalms (2023); the second half is a collection of Simon & Garfunkel classics."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "finance",
+      "headline": "Writ day, 22 vacant portfolios, and a caretaker reshuffle that made the PM the acting money man",
+      "summary": "With the writ returned on Monday, five outgoing ministers' 22 portfolios have been reassigned \u2014 Christopher Luxon hands himself acting Finance Minister, 'very much an interim measure,' as four parties push toward a government before Christmas.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Monday 7 December is writ day: the 2026 election is formally done, and the caretaker government has reshuffled. With Nicola Willis, Chris Bishop, Paul Goldsmith, Brooke van Velden and Mike Butterick \u2014 22 portfolios between them \u2014 no longer able to serve as caretaker ministers, Christopher Luxon takes over as acting Finance Minister, with the rest of the 22 portfolios redistributed under the 2023 coalition agreements. New acting ministers take over on Wednesday 9 December, and hold office until a government is formed. No formal coalition talks were held over the weekend, RNZ reports, and sources expect them to ramp up now the writ is back; Luxon dismissed reports of slow talks as 'utter rubbish and total fabrication,' confirmed meetings this week \u2014 including with ACT leader David Seymour today \u2014 and says he is hopeful of a government before Christmas, 'take as long as it takes.'"
+        },
+        {
+          "kind": "banter",
+          "text": "Somewhere in the Beehive, a Post-it note with 'Finance Minister' on it has been stuck to a door in felt-tip, because the PM is, and we quote, 'very much an interim' in charge of the nation's finances. It has the same energy as a mate who was 'just crashing on the couch for a few weeks' and now has a standing desk and a doorstop named after himself. The best bit is the fine print: acting ministers can keep the day-to-day running but cannot make significant decisions, new policy or change existing policy. So the entire executive is in read-only mode while four parties try to agree on absolutely everything, before Christmas, 'as long as it takes,' with no formal talks held over the weekend and negotiations now expected to 'ramp up' \u2014 the political equivalent of the gym membership you renewed in January. And the single best job title in the land goes to Cameron Brewer, acting Space Minister. We would ask what a Space Minister does, but under caretaker rules he cannot make significant decisions anyway, so presumably the celestial bodies will just have to hold tight."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (6 Dec 2026, 'Christopher Luxon becomes acting Finance Minister'; 7 Dec 2026, 'Talks to form next government expected to ramp up this week'): Writ day was Monday 7 December 2026. Nicola Willis, Chris Bishop, Paul Goldsmith, Brooke van Velden and Mike Butterick, holding 22 portfolios between them, could no longer serve as caretaker ministers. Acting appointments take effect 9 December until a government is formed. Luxon takes Finance from Willis; other reassignments include Upston (Economic Growth and Social Investment), Brown (Associate Finance, Attorney-General), Potaka (Housing, Treaty of Waitangi Negotiations), Watts (Infrastructure, RMA Reform), Meager (Transport), Mitchell (Justice), and van Velden's portfolios split between ACT leader David Seymour and deputy Nicole McKee \u2014 described by Luxon as in line with the 2023 coalition agreements. Acting ministers conduct day-to-day business but cannot make significant decisions, new policy, or policy changes. National and ACT confirmed to RNZ no formal coalition talks were held over the weekend; sources expect a faster pace now recounts are complete and the writ returned. Luxon's quotes ('utter rubbish and total fabrication'; hopeful of a government before Christmas; 'take as long as it takes') and his meeting with ACT leader David Seymour on Monday as reported by RNZ and NZ Herald (6 Dec 2026, Tom Rose)."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (7 Dec 2026, Black Ferns Sevens thump Australia to claim 50th tournament win)",
+      "RNZ (7 Dec 2026, Paul Simon announces his last tour of New Zealand)",
+      "RNZ (6 Dec 2026, Christopher Luxon becomes acting Finance Minister)",
+      "RNZ (7 Dec 2026, Talks to form next government expected to ramp up this week)",
+      "NZ Herald (6 Dec 2026, Tom Rose, Christopher Luxon hopes to form coalition government before Christmas)"
+    ],
+    "qa_verified": true
+  }
+}
