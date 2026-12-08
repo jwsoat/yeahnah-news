@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-09",
+  "date": "2026-12-09",
+  "edition": "Issue 061: A $30.2m shift worker who clocked back on, a nation of dumpling-lasagne googlers, and round three of Sandpapergate",
+  "tagline": "Your 3-minute Wednesday: the Aucklander who won $30.2m on a work break and finished his shift anyway, Google's 2026 list revealing a nation obsessed with four World Cups and feijoa fizz, and the Black Caps walking into Australia's latest sandpaper bunfight.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "finance",
+      "headline": "Won $30.2m on a work break, then finished the shift: the most relatable lottery story of the year",
+      "summary": "The mystery Auckland winner of this year's biggest Powerball jackpot - $30.2m - came forward this week, revealing he found out on his Sunday shift break and clocked back on anyway.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The mystery owner of this year's biggest winning Lotto ticket has come forward. The Aucklander won $30.2 million in Saturday's Powerball draw - confirmed as this year's biggest jackpot - and revealed he first found out on his Sunday shift work break, then went back and finished his shift, even as a multimillionaire, although the NZ Herald reports he was struggling to keep a - presumably a straight face - throughout. Four other players, two in Auckland and two in Christchurch, each won $200,000 in the same draw, while a ticket bought at New World Feilding netted its owner $700,000 via Strike Four."
+        },
+        {
+          "kind": "banter",
+          "text": "Forget comeback tours and celebrity weddings - this is the feel-good content of the year: a man gets told he now owns thirty point two million dollars, and his first instinct is well, I've got two hours of shift left, so. Let's be honest, that is either the most dedicated worker in New Zealand history or a man so deep in the labour-vs-pay bracket that he genuinely didn't hear the number. $30.2m is roughly 1,200 years of an average kiwi wage, and he still did the Sunday shift. Somewhere, a manager has already put this on the noticeboard as proof that hard work pays off - technically true, though the hard work and the payoff here are only distantly related by a lottery ticket. We would just like two things: did he pack his own lunch that day, and does he still have the New World Feilding tip for us next week."
+        },
+        {
+          "kind": "fact",
+          "text": "NZ Herald (8 Dec 2026, 'Auckland Lotto Powerball winner comes forward to claim $30.2m jackpot after winning at work', Herald Reporters): The Auckland ticket claimed $30.2m, described as this year's biggest winning Lotto ticket. The winner learned of it on his Sunday shift work break and went on to finish his shift, 'albeit struggling to keep a' (the Herald quote ran mid-sentence). Four other players - two in Auckland and two in Christchurch - each won $200,000 in the same Saturday draw, and a ticket bought at New World Feilding returned $700,000 on Strike Four."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "Google's 2026 in New Zealand: four World Cups, a dumpling lasagne, and a very emotional loss list",
+      "summary": "Google's Year in Search shows Kiwis spent 2026 looking up four different World Cups, the election, whether Dolly Parton had died, and - above bacon and egg pie - exactly how to make a viral dumpling lasagne.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Google has published its Year in Search for New Zealand, and 2026 was apparently a year of great sport, great stress, and one very specific savoury meal. Five of the country's top six overall trending searches were global sports tournaments - the FIFA World Cup, Winter Olympics, Rugby League World Cup, T20 World Cup and ICC Women's T20 World Cup. The general election and where to vote also made the list, as did tracking ex-tropical cyclone Vaianu, earthquake near me and the Mount Maunganui slip. All Whites winger Elijah Just topped the list of most-searched Kiwis. And on the recipe front, the viral dumpling lasagne beat bacon and egg pie, while sweet searches crowned feijoa fizz."
+        },
+        {
+          "kind": "banter",
+          "text": "This list is basically a national diary, and reading it is like watching a friend's search history: five of your top six searches were sports tournaments you did not personally play in, and every one happened in the same year. Somewhere in those numbers is the story of a nation that built its whole year around watching other people chase balls while also asking Google, in a mild panic, exactly where Cyclone Vaianu is now. Our favourite entries out themselves immediately. Someone out there googled dumpling lasagne recipe more than the whole country googled bacon and egg pie - there is a specific household in Aotearoa that has single-handedly moved our national palate, and we respect them. And pshaw being a top-definition search means more than one of us got extremely confident in a words argument and then had to check. Nice to know we are also searching for where to vote and who won the election - a democracy of curiosity. Although to whoever asked how did Dolly Parton die: it's fine, it's a loss-list year, she's touring - check the dates next time."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (9 Dec 2026, 'Google reveals what New Zealanders were searching for in 2026', staff reporters): Google's 2026 Year in Search for NZ lists five of the top six overall trending searches as global sports tournaments (FIFA World Cup, Winter Olympics, Rugby League World Cup, T20 World Cup, ICC Women's T20 World Cup); the sixth was ex-tropical cyclone Vaianu. Other top searches included the election, NZTA restricted licence changes, and, during severe weather, earthquake near me and the Mount Maunganui slip. All Whites standout Elijah Just was the most-searched Kiwi. Dumpling lasagne recipe topped the savoury recipes list ahead of bacon and egg pie; feijoa fizz recipe topped the sweet list. Dolly Parton topped the loss search list. Full category lists are published by RNZ from Google's 2026 Year in Search data."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "sport",
+      "headline": "The Black Caps walk into round three of Sandpapergate, 41 years of history on their backs",
+      "summary": "Australia started the Perth Test against New Zealand still wrangling over the reborn Sandpapergate scandal - Usman Khawaja's autobiography rekindled it - as Pat Cummins accepts he may cop boos, and the Black Caps chase a first series win in Australia since 1985.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Australia begin the first of four Tests against New Zealand at Perth Stadium today, trying to draw a line under a month of turmoil over the Sandpapergate affair. Usman Khawaja's autobiography rekindled debate over the 2018 ball-tampering scandal, reopening old wounds and setting off weeks of wrangling over responsibility. Captain Pat Cummins - who, with Josh Hazlewood and Mitchell Starc, insists he knew nothing of Cameron Bancroft's plan to use sandpaper against South Africa - says he is prepared to accept a few boos from the Perth crowd if it means a packed house. The Black Caps, who have not won a series in Australia for 41 years and last beat them in the longest format in 2011, name their side at the toss with a four-pronged pace attack. New Zealand would leapfrog Australia into the top two of the World Test Championship standings with at least two wins in the series."
+        },
+        {
+          "kind": "banter",
+          "text": "Australia finally have a home series to be excited about, and the most talked-about thing in the room is still an incident from eight years ago involving a bit of sandpaper and a lot of hand-wringing. There is a version of this story where the hosts want to look the tourists in the eye - but first they all have to stare at the floor and agree on who knew about the sandpaper. Cummins, admirably, has decided the price of a packed 60,000-seat stadium might be a few boos, which is honestly the most reasonable trade deal Australia has ever offered anyone. Meanwhile the Black Caps swan in with four pace bowlers, a 36-degree heatwave, and a 41-year monkey on their back, refusing to point out that the hosts are currently holding a classroom-style blame session instead of training. Captain Tom Latham, diplomatic as ever, has noted that turmoil can bring a team closer together - sport's way of saying please let them focus on us and not the sandpaper. New Zealand cricket, somehow the calming influence at a Perth party Australia threw for itself."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (9 Dec 2026, 'Sandpapergate overshadows Australia's backyard squabble with New Zealand', with Reuters; updated 9:35am): The First Test of a four-match series between Australia and New Zealand began at Perth Stadium on 9 December 2026. Usman Khawaja's autobiography reignited debate over the 2018 ball-tampering affair. Cummins, Hazlewood and Starc maintain they knew nothing of Cameron Bancroft's sandpaper plan; Bancroft was banned nine months and remains convinced the bowlers knew. Cummins said he would accept jeers for a packed crowd. Of the three punished players in 2018, only Steve Smith remains in the side. The Black Caps have not won a Test series in Australia in 41 years and last beat them in the longest format in 2011; they confirmed a four-pronged pace attack at the toss. Australia confirmed debutants Jack Clayton (number three) and Corey Rocchiccioli (spinner), with Scott Boland among the quicks. New Zealand could move into the top two of the World Test Championship standings with at least two series wins. Day-one Perth heat was forecast at 36 degrees Celsius."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "NZ Herald (8 Dec 2026, Herald Reporters, Auckland Lotto Powerball winner comes forward to claim $30.2m jackpot after winning at work)",
+      "RNZ (9 Dec 2026, Google reveals what New Zealanders were searching for in 2026)",
+      "RNZ (9 Dec 2026, Sandpapergate overshadows Australia's backyard squabble with New Zealand, with Reuters)"
+    ],
+    "qa_verified": true
+  }
+}
