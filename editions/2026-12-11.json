@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-11",
+  "date": "2026-12-11",
+  "edition": "Issue 062: A seven-figure netball lifeline from the four-day-week bloke, AI's crowned prophet, and the lobster salad that finally caught up with a Hilton",
+  "tagline": "Your 3-minute Friday: how Andrew Barnes' gift kept a five-team Netball Premiership alive, Time crowning the man whose AI might cure cancer (or end us all), and Nicky Hilton saying sorry for a decade-old lobster salad.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Netball's new Premiership saved by a seven-figure gift from the bloke who invented the four-day week",
+      "summary": "Netball NZ has confirmed a five-team Netball Premiership for 2027 after a seven-figure gift from 4 Day Week founder Andrew Barnes rescued the competition, following the collapse of a privatisation bid in late October.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Netball New Zealand has confirmed a new-look Netball Premiership will launch in 2027 - a five-team, 13-week season running May to July, with the Mystics, Magic, Pulse, Steel and Tactix owned independently of the national body. The pre-Christmas announcement follows a seven-figure philanthropic gift from Kiwi business leader and 4 Day Week founder Andrew Barnes, after the bid to privatise the league collapsed in late October and months of uncertainty over domestic netball's future. Netball NZ CEO Jennah Wootten praised Barnes' 'extraordinary generosity', saying the gift gave the sport confidence to plan with ambition. The Stars will not be part of the 2027 competition. The NZ Herald reports Sky is currently uninterested in broadcasting the domestic competition, leaving TVNZ as the likely option - the state broadcaster paid nothing for rights this year, with Netball NZ funding the competition out of its own cash reserves at a cost of about $6 million by November."
+        },
+        {
+          "kind": "banter",
+          "text": "Let's sit with the economics of this one: the biggest women's sport in the country has just been rescued by a rich man's cheque - after the 'commercial' model collapsed, the broadcaster paid nothing for the rights, and the sport quietly burned $6m of its own savings. So the most reliable business model in NZ domestic netball right now is philanthropy, and the philanthropist is the bloke famous for arguing everyone should work less. One sponsorship deal away from the league being renamed the Work-Life Balance Premiership, proudly brought to you by Friday afternoons. The Stars are out for 2027, and nobody deserves to find out they are on the bench via a festive press release. But for the five teams still in, and the 150,000-strong fanbase, this is genuine Christmas-morning news - proof that when the market fails, sometimes a bloke with a four-day-week ideology and a seven-figure-sized heart just buys the future outright."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff (10 Dec 2026, 'Extraordinary generosity: Businessman backs new Netball NZ premiership competition for 2027', Stuff sports reporters): The five-team Netball Premiership launches in 2027 with a 13-week season from May to July; the Mystics, Magic, Pulse, Steel and Tactix will be owned independently of Netball NZ, while The Stars are not part of the 2027 competition. The announcement followed a seven-figure gift from business leader Andrew Barnes; CEO Jennah Wootten cited his 'extraordinary generosity', and a bid to privatise the league collapsed in late October. NZ Herald (10 Dec 2026, 'Netball NZ gifted seven-figure sum by Kiwi entrepreneur to save domestic competition', Nathan Limm): Barnes is the founder of 4 Day Week and has also offered to advise the Netball NZ board. The Herald reported Sky is currently uninterested in broadcasting the competition, leaving TVNZ as the likely option, and that this year the state broadcaster paid nothing for rights while Netball NZ funded the competition from cash reserves, costing about $6 million by November."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "Time crowns the man whose AI might cure cancer (or wipe us all out) as its Person of the Year",
+      "summary": "Time magazine named Anthropic CEO Dario Amodei its 2026 Person of the Year - a 'prophet of the AI age' whose less-than-six-year-old company topped SpaceX's IPO record and this week barred its Claude models from helping crack encryption.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Time magazine has named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role in making 'historic decisions' about the way AI changes the world. Editor-in-chief Sam Jacobs called Amodei 'the author of this dizzying moment' and a 'prophet of the AI age', noting that by Amodei's own telling, AI could cure cancer - and could also wipe us all out. Anthropic, created less than six years ago, began trading on the Nasdaq in November after pricing its IPO at $83 a share, above its expected range and reportedly toppling SpaceX's record for the largest ever. In the same week as the award, Anthropic announced it is barring use of its Claude models to develop new or improved methods for breaking widely used cryptography, expanding existing cyber safeguards."
+        },
+        {
+          "kind": "banter",
+          "text": "2026 has officially crowned its main character, and it's a man whose pitch for his own invention is 'this might cure cancer, and it might also end all of us - either way, I'm building it first'. Objectively the most honest product disclaimer in tech history. The citation says he is 'willing humanity into a new reality of his making, in part because he could not stand to see anyone else do it', which translated from prophet-speak reads as 'I did not want anybody else getting the credit'. And the man has had a week: list your company above SpaceX's record IPO, then in the same breath announce your very clever models are not allowed to practise lock-picking on everyone's banking. Time's winners list is a hall of fame that includes Taylor Swift, a Ukrainian president and a twice-crowned American former president - so the actual award criteria are now, frankly, vibes. Congratulations to Dario Amodei, this year's person who most shaped your year, whether you asked for it or not."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (11 Dec 2026, 'Anthropic CEO Dario Amodei named Time's Person of the Year', 7:15am, with Reuters): Time's Editor-in-Chief Sam Jacobs wrote that Amodei is 'the author of this dizzying moment' and a 'prophet of the AI age', creating Anthropic less than six years ago; the citation noted that by Amodei's own telling, AI could cure cancer and could also 'wipe us all out'. Time has named a person of the year since 1927; recent honourees include Donald Trump (2024 and 2016), Taylor Swift, Volodymyr Zelenskiy and Elon Musk. RNZ homepage photo caption (11 Dec 2026, AFP/Reuters): Anthropic began trading on the Nasdaq on 19 November 2026 after pricing its IPO at $83 a share, above its expected range and toppling SpaceX's IPO to set a new record. RNZ/Reuters also reported Anthropic announced on Tuesday it is barring use of its Claude AI models to develop new or improved methods for breaking widely used cryptography, citing concern among security researchers that AI models could eventually help crack the encryption protecting banking, messaging and government communications."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "entertainment",
+      "headline": "Nicky Hilton's decade-old lobster salad beef ends in a very public 'genuinely sorry'",
+      "summary": "Ten years after texting her nanny the menu from The Ivy and being mortified by a lobster salad order, billionaire heiress Nicky Hilton copped a week of internet mockery and apologised on Instagram.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Billionaire heiress Nicky Hilton has apologised for publicly rebuking the woman who nannied her first child a decade ago - over a lobster salad. On The Bossticks podcast on 30 November, Hilton recounted messaging the nanny a menu during a family lunch at The Ivy in Los Angeles, being told the nanny wanted the lobster salad, and feeling too embarrassed to tell her parents. After more than a week of online mockery over the optics of a Hilton policing a nanny's salad order, she initially doubled down, calling it a matter of universal manners. Then, on Thursday (US time), she conceded on Instagram that her comments had been 'insensitive' and that she was 'genuinely sorry'. She also suggested 'lingering resentment' played a part, saying the former nanny had 'ended up stealing from me'."
+        },
+        {
+          "kind": "banter",
+          "text": "This one is the definitive 2026 class-conflict text, and the timeline is gorgeous: a billionaire heiress, ten years on, is still professionally haunted by a seafood dish, and the internet has turned the whole saga into a morality play where the nanny won before anyone even started arguing. Let's just linger on the details. A woman whose family name is on actual hotels is telling the world that her parents' generosity had a limit, and the limit was: one lobster salad, and how dare you. Her defence - 'this has nothing to do with what one can or can't afford' - is doing heroic work, delivered by one of the few humans alive who has never had to check the right-hand column of a menu. Credit where it's due: the 'she also stole from me' footnote arrived like a lawyer smacking a napkin on the table, and the apology itself lands warm enough. But the ledger is settled: the nanny got the salad, a decade of story material, and the entire internet's sympathy. We know who won this argument, and it was never the heiress."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff (10 Dec 2026, 'Billionaire heiress genuinely sorry after rebuking her nanny for ordering lobster salad', Stuff reporters): On The Bossticks podcast (30 Nov), Nicky Hilton recounted texting her former nanny a menu during a family lunch at The Ivy in Los Angeles and being embarrassed when the nanny asked for the lobster salad. After over a week of online criticism - much of it noting the family could easily afford the order - she initially defended her position as universal good manners, telling TikTok commenters the story 'has nothing to do with what one can or can't afford'. On Thursday (US time) she apologised on Instagram, saying the anecdote was 'insensitive' and she was 'genuinely sorry'. Hilton also told TikTok commenters the nanny worked for her nearly 10 years ago and 'ended up stealing from me' - a claim reported by Stuff as Hilton's account, not independently verified. The NZ Herald ran premium lifestyle coverage of the controversy on 10 Dec 2026 ('The Nicky Hilton lobster salad controversy perfectly sums up 2026')."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "Stuff (10 Dec 2026, Extraordinary generosity: Businessman backs new Netball NZ premiership competition for 2027, Stuff sports reporters)",
+      "NZ Herald (10 Dec 2026, Netball NZ gifted seven-figure sum by Kiwi entrepreneur to save domestic competition, Nathan Limm)",
+      "RNZ (11 Dec 2026, Anthropic CEO Dario Amodei named Time's Person of the Year, with Reuters)",
+      "Stuff (10 Dec 2026, Billionaire heiress genuinely sorry after rebuking her nanny for ordering lobster salad, Stuff reporters)"
+    ],
+    "qa_verified": true
+  }
+}
