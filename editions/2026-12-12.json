@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-12",
+  "date": "2026-12-12",
+  "edition": "Issue 063: A knitted waka, a resurfaced Black Caps fightback, and the world's most relaxed cyber crisis",
+  "tagline": "Your 3-minute Saturday: how a neon-pink woollen waka gave Auckland's waterfront its best centrepiece in years, Nicholls' century and a no-ball miracle keeping the Aussies honest in Perth, and a government telling us it definitely is not a crisis while suggesting we open a second bank account.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Black Caps edge into the lead after Nicholls' century and the no-ball that brought a bloke back to life",
+      "summary": "New Zealand reached 383-7 at stumps on day three to hold a four-run lead over Australia in Perth, riding Henry Nicholls' gritty 125 and a record seventh-wicket stand after Glenn Phillips was famously reprieved by a no-ball.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand edged into a four-run lead over Australia on day three of the first Test in Perth, reaching 383-7 at the close and chasing down the hosts' 379. Henry Nicholls ground out a gritty 125 from 277 balls, and a 141-run stand between Glenn Phillips (79) and Tom Blundell (58 not out) swung the day back New Zealand's way - a record seventh-wicket partnership for NZ against Australia. Phillips survived the wildest moment of the Test: he was caught one-handed by spinner Corey Rocchiccioli at short mid-wicket and was already walking off before umpires ruled the delivery a no-ball and waved him back. Australia captain Pat Cummins, who was booed on day one over his denials about the 2018 ball-tampering scandal, finished Nicholls' innings with an outstanding diving, over-the-shoulder catch and celebrated emphatically."
+        },
+        {
+          "kind": "banter",
+          "text": "Test cricket delivered its full soap-opera quota in one afternoon. Most professional sports, when you get out, you are required to leave. Test cricket alone allows a man to be declared out, start the long lonely walk to the sheds, and then get summoned back because the technology behind him belatedly cleared his name. And somewhere in England, the official embalmer of the old ball was watching a New Zealander bag 125 and wondering why none of this drama could have happened to a plain, honest, non-tampered ball. The real winner on the ledger though is the Australian captain - told off by the crowd all day over his stand on the ball-tampering saga, he responded by fielding like a circus juggler catching china plates thrown from a backfiring cannon. Whatever cricket's other sins, it remains the one game where the headline act can be a captain sprinting backwards with his eyes on the sky. Warm up the Saturday morning, because this one is teetering on the most beautiful of knife-edges."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (12 Dec 2026, New Zealand edge into four-run lead over Australia after Nicholls 125, Martin Parry/AFP, via AAP/Photosport): New Zealand closed day three at 383-7 in Perth, a four-run lead over Australia's first-innings 379. Nicholls scored 125 from 277 balls, bringing up his century off the 219th ball; he has now scored a Test century against nine different nations. The Phillips-Blundell seventh-wicket stand of 141 set a record for New Zealand against Australia. Phillips was bowled by Rocchiccioli for 79 after a one-handed catch at short mid-wicket was overturned when the delivery was ruled a no-ball. Blundell was dropped on 32. Cummins was booed on day one over his denials relating to the 2018 ball-tampering scandal; his diving catch dismissed Nicholls. Day four resumes Saturday 12 December."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "culture",
+      "headline": "The six-metre, neon-pink, crocheted waka has landed on the Auckland waterfront and it is exactly as good as it sounds",
+      "summary": "A 600-ball, 1,200-hour double-hulled waka crocheted from neon wool by Otahuhu's Lissy Robinson-Cole and Rudi Robinson has gone on display at Auckland's Maritime Museum until April.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "A six-metre, neon-pink crocheted waka has gone on display at Auckland's Maritime Museum today. Titled Punanga Pohewa - Waka of Dreams, the double-hulled canoe is 2.4 metres wide and 3.8 metres high, built from 600 balls of wool and 1,200 hours of work by Otahuhu couple Lissy Robinson-Cole (Ngati Hine, Ngati Kahu) and Rudi Robinson (Te Arawa, Ngati Paoa), made in collaboration with artist Hollie Tawhiao (Ngati Tiipa). It is the pair's second giant soft landmark, following a full-size woollen wharenui they crocheted in 2023. Admission to the museum is free for Auckland residents, and visitors can make pompoms with the artists free over the opening weekend (12-13 December). The waka will be on display until 4 April."
+        },
+        {
+          "kind": "banter",
+          "text": "Let's just sit with the headline for a second: a six-metre, neon-pink, crocheted waka. That is the happiest string of words the news cycle has produced in months, and it comes straight from the artists' stated philosophy of big, bigger, biggest - a glorious full-frontal assault on the national instinct to keep things modest and play it safe. The backstory only improves it. Lissy was recovering from major surgery while they made this thing, so Rudi was sprinting between the workshop (carving and crocheting an actual boat) and the kitchen (delivering cups of tea and lunch), a domestic division of labour that quietly makes him the only man in Aotearoa simultaneously pulling shifts as lead boat-builder and hot-beverage welfare officer. First a full-size woollen meeting house, now a dreamliner in fluorescent yarn - at this rate the couple is single-handedly crocheting the entire cultural landscape, one giant soft structure at a time, and frankly we are here for every square centimetre of it."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (12 Dec 2026, 600 balls of wool, 1200 hours of work: Artist couple crochet six-metre neon pink waka, RNZ Digital reporters and Afternoons): The waka Punanga Pohewa - Waka of Dreams is a double-hulled canoe measuring 2.4m wide and 3.8m high, made from 600 balls of wool over 1,200 hours by Otahuhu couple Lissy Robinson-Cole (Ngati Hine, Ngati Kahu) and Rudi Robinson (Te Arawa, Ngati Paoa), in collaboration with artist Hollie Tawhiao (Ngati Tiipa). It follows their full-size woollen wharenui crocheted in 2023. Lissy Robinson-Cole told RNZ the pair approach work with a big, bigger, biggest philosophy, and Rudi carved, crocheted and cared for her during her recovery from major surgery during production. The waka is on display at Auckland's Maritime Museum from 12 December until 4 April; admission is free for Auckland residents and visitors can make pompoms with the artists free on 12-13 December."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "tech",
+      "headline": "'Definitely not a crisis': NZ's cyber attack wave meets the government's most relaxed reassurance yet",
+      "summary": "The government denies New Zealand's surge in cyber attacks is a crisis, even as the NCSC fields an AI attack a day, supermarkets, banks and Crown Law get hit, and the Reserve Bank suggests Kiwis hold accounts at two banks.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The government is denying that New Zealand's wave of cyber attacks amounts to a crisis, even as experts say the country should be treating the threat like a major natural disaster. In recent weeks breaches have hit a major Australian bank, the government's legal adviser Crown Law, Woolworths, Bunnings and other organisations, and the National Cyber Security Centre says it is now dealing with one AI-driven attack every day. Security experts - including Catalyst IT managing director Don Christie and University of Auckland senior lecturer Ulrich Speidel - called it a national and economic crisis, warning an attack that knocked out banks, petrol-station pumps and supermarket payments could be as destructive as an earthquake. Associate National Security Minister Mark Mitchell told RNZ it is not a crisis, while caretaker Prime Minister Christopher Luxon called the frequency of attacks concerning and urged Kiwis to review their security settings."
+        },
+        {
+          "kind": "banter",
+          "text": "Read the reassurance and the alarm in the same breath and tell us you don't feel the universe wobbling slightly. Official line one: this is definitely not a crisis. Official line two, delivered in the exact same news cycle: everyone should probably open a second bank account just to be safe. One AI attack a day is, by definition, a daily occurrence; our cyber defence is currently being run on a trust me it is fine basis while the Reserve Bank took its own website offline after a potential attack and simultaneously handed out advice for surviving the apocalypse via spreadsheet. Folks, when your central bank can't keep a webpage on the internet without a plan B, calling it not a crisis is doing some extremely heavy lifting. The experts are not even asking for drama, just that the reaction match the size of the thing - which is to say: stop reassuring us like you are hiding the smoke alarm, and start defending us like there is an actual fire."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (11 Dec 2026, Government denies wave of cyber attacks is a crisis as experts increasingly raise alarm, Lauren Crimp and Russell Palmer): The National Cyber Security Centre told RNZ it is dealing with one AI cyber attack every day. Recent breaches named include a major Australian bank, Crown Law, Woolworths and Bunnings. Catalyst IT managing director Don Christie called the wave a national crisis and major economic threat requiring a crisis response comparable to an earthquake; University of Auckland senior lecturer Ulrich Speidel said the problem was slowly getting to crisis level and an attack could be as destructive as a major earthquake or volcanic eruption. Associate Minister Mark Mitchell told RNZ it is not a crisis and said the government was on standby to help. Caretaker Prime Minister Christopher Luxon described the frequency of attacks as concerning and urged Kiwis to keep devices updated, enable multi-factor authentication and use strong passwords. NZ Herald (12 Dec 2026, Reserve Bank wants Kiwis to have two banks) reported the Reserve Bank urging consumers to consider holding accounts at two separate banks as a safeguard after its own website was taken offline over a potential cyber exploit; Stuff (12 Dec 2026) separately reported an international passport hack involving API vulnerabilities in which researchers say celebrities including Angelina Jolie and Bill Gates were caught up."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (12 Dec 2026, New Zealand edge into four-run lead over Australia after Nicholls 125, Martin Parry/AFP)",
+      "RNZ (12 Dec 2026, 600 balls of wool, 1200 hours of work: Artist couple crochet six-metre neon pink waka, RNZ Digital/Afternoons)",
+      "RNZ (11 Dec 2026, Government denies wave of cyber attacks is a crisis, Lauren Crimp and Russell Palmer)",
+      "NZ Herald (12 Dec 2026, Reserve Bank wants Kiwis to have two banks)",
+      "Stuff (12 Dec 2026, Celebrities, politicians and tech leaders appear to be caught up in huge passport hack)"
+    ],
+    "qa_verified": true
+  }
+}
