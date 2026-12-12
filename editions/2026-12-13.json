@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-13",
+  "date": "2026-12-13",
+  "edition": "Issue 064: A bottle in Osaka, four sheep per Kiwi, and the machines that still lose to a toddler",
+  "tagline": "Your 3-minute Sunday: the year’s most politely-worded apology out of a Japanese rugby club, the national sheep-to-human ratio crashing to 4.3 (and falling), and a room full of the world’s best AI losing a language contest to a creature that communicates mainly by screaming.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "A bottle to the head, stitches, and the year’s most politely-worded apology: inside Akira Ioane’s Osaka brawl",
+      "summary": "Former All Black Akira Ioane needed stitches after being hit with a bottle while intervening in an Osaka street fight; his club fronted a press conference to confirm he ’retaliated with violence’.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Former All Black Akira Ioane required stitches after being struck with what appeared to be a liquor bottle during a street altercation in Osaka, his Japanese club has confirmed. The Hanazono Kintetsu Liners said teammate Ryno Pieterse was surrounded by a group of eight to 10 people in the Dotonbori entertainment district at about 10.30pm on 14 August, and was spat on and punched before pushing one of his assailants to the ground. Ioane intervened, was struck on the back of the head with an object resembling a liquor bottle, retaliated, and sustained a head injury requiring stitches. Both players have been stood down from team activities while the club investigates, and team director Manabu Komakita fronted a press conference in Higashiosaka, apologising for the considerable trouble the club had caused. The brawl, caught on video posted to X on 9 December, has also cost the Liners’ forwards coach and former All Black Ross Filipo a week-long stand-down. Osaka Police told the NZ Herald they were aware of the footage but did not treat the incident as a police matter; Ioane was not named for the club’s season opener."
+        },
+        {
+          "kind": "banter",
+          "text": "Somewhere between a bloke getting bottled and a team director standing at a podium saying the words ’retaliated with violence’, we left reality behind and found a masterpiece of corporate comms. Get glassed, bleed, apparently push back, and you don’t get a telling-off - you get language so careful it belongs on a disclaimers page. ’An object resembling a liquor bottle’ is the most exquisite way ever devised to say ’a bottle’. The club has written this incident up like an annual report: eight to 10 assailants, one retaliation, and a press conference where the loudest noise was the sound of an apology being steamrolled into a press release. Somewhere in Osaka, the part-timer who films street fights has just become an executive producer."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff (13 Dec 2026) and NZ Herald (13 Dec 2026) reporting on the Hanazono Kintetsu Liners press conference: club said teammate Ryno Pieterse was surrounded by eight to 10 people in Dotonbori around 10.30pm on 14 August, was spat on and punched, and pushed one assailant to the ground; Ioane intervened, was struck on the back of the head with an object resembling a liquor bottle, retaliated and required stitches. Team director Manabu Komakita said: ’We sincerely apologise for the considerable trouble we have caused.’ Both Ioane and Pieterse were stood down from team activities pending investigation; forwards coach Ross Filipo was stood down for a week. Ioane, 31, left the Blues for the Osaka-based Division Two club in 2024 and switched eligibility to Samoa this year. Osaka Police told the Herald they were aware of the footage but did not treat it as a police matter; Ioane was not named for the club’s season opener."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "agriculture",
+      "headline": "New Zealand’s sheep-to-human ratio has crashed to 4.3:1 and the national identity is on a slow boat to beef",
+      "summary": "The national flock is 22.8 million sheep - down 2% - leaving just 4.3 sheep per Kiwi after peaking near 22 per person in the 1980s, even as a record lambing rate of 136% nudges the lamb crop up.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand is now home to 22.8 million sheep - barely 4.3 for every person - as the national flock keeps shrinking, according to Beef + Lamb New Zealand’s lamb crop report for 2026/27. Total sheep numbers are down 2% on last year: breeding ewe numbers fell nearly 2% to just over 14 million as farmers continue shifting towards beef cattle. But the lamb crop itself is up 1.1% to 20.4 million this spring, helped by a record national lambing rate of 136% - more twins and triplets, better survivability - and farmgate prices for wool and sheepmeat are recovering. ’We’ve seen a fantastic result,’ Beef + Lamb chair Kate Acland said. It is still a long way from the 1980s, when the country peaked at around 22 sheep per person. Lamb export forecasts are similar to last season at 17.2 million head."
+        },
+        {
+          "kind": "banter",
+          "text": "Right, that’s it, the national mascot is in intensive care. Once upon a time every Kiwi was personally underwritten by 22 sheep; now we’re down to 4.3 and falling, and the best the industry can offer is a record lambing rate - which is the agricultural equivalent of cramming more people into fewer houses and calling it productivity gains. And grimacing through it: the farmers are out here doing actual productivity miracles, more lambs from fewer ewes, while every other sector cries about headwinds. But we have to face the real news: the sheep are quietly turning into beef. The nation that built a tourism campaign on hills of fluffy white has gone from 22 sheep per person to 4.3, which is now below the national rugby-to-excuses ratio. Somewhere, a Tourism NZ photoshopper is being paid overtime to make one sheep look like 22."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (12 Dec 2026) and NZ Herald (12 Dec 2026) on the Beef + Lamb New Zealand lamb crop report 2026/27: national flock 22.8 million sheep (including lambs, breeding ewes, rams and hoggets), down 2% on last year; sheep per person now 4.3 after peaking around 22 in the 1980s. The lamb crop (lambs tailed) was 20.4 million this spring, up 1.1%. Breeding ewe numbers fell nearly 2% to just over 14 million. Chair Kate Acland cited a record national lambing rate of 136%, strong pricing expected to hold for a year or two, and lamb export forecasts similar to last season at 17.2 million head."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "tech",
+      "headline": "The world’s best AI cannot learn a language as fast as a baby, and the BabyLM Challenge has the scoreboard to prove it",
+      "summary": "At the fourth annual BabyLM Challenge in Budapest, 44 top teams trained models on roughly 100 million words and still got stuck: language-rule scores frozen at 2023 levels, meaning scores below them, and reasoning barely better than random.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The world’s best language AI still cannot learn a language as efficiently as an actual baby, according to results from the fourth annual BabyLM Challenge, held in Budapest. The yearly competition trains AI models on only as many words as a 10-year-old might have encountered - roughly 100 million - and tests them against human benchmarks. This year 44 teams tried approaches ranging from baby talk to pairing text with images, and per an RNZ Life write-up of the results, scores on language rules remain stuck at 2023 levels while meaning-based tasks scored below 2023 levels; on advanced real-world reasoning tasks, the best models barely beat random guessing. The 2024 winning model needed 200 passes through its entire training set - like a 10-year-old hopping in a time machine and repeating their life. By contrast, one estimate cited in the piece puts the data advantage of AI at needing around 50,000 times more words than a baby to learn language."
+        },
+        {
+          "kind": "banter",
+          "text": "Read that twice and pre-order the fireworks: every AI company on Earth has spent the past three years explaining how machines are about to take everybody’s job, and collectively the machines cannot out-learn a creature whose main communication skills are screaming, pointing, and weaponised raisins. A run-of-the-mill model needs roughly 50,000 times more words than a baby who cannot yet reliably locate its own feet. That is not a race, that is an admission of defeat by spreadsheet. And the kicker: last year’s winner learned by hopping into a time machine 200 times and re-living the same childhood, officially making it the only entity in technology with a worse work-life balance than the rest of us. If a single training run has the carbon footprint of raising 15 humans, then Big AI is secretly the largest family-planning program in history. Suck on that, singularity."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ Life (13 Dec 2026) discussing the 4th annual BabyLM Challenge held in Budapest: 44 teams trained models on roughly 100 million words (comparable to a 10-year-old’s exposure); language-rule scores stayed at 2023 levels and meaning-task scores fell below 2023, while advanced reasoning tasks barely beat random guessing. As presented by RNZ, the 2024 winning model passed through its training set 200 times; the article’s own estimates put a run-of-the-mill model as needing roughly 50,000 times more words than a baby and pegged a single training run’s carbon impact as comparable to raising 15 babies to adulthood - those two figures are the author’s estimates as reported by RNZ. The article also cites OpenAI’s losses (via WSJ reporting) as the commercial motivation for the cheaper-than-a-human goal."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "Stuff (13 Dec 2026, Former All Black Akira Ioane needed stitches after being struck with bottle in Japan street fight)",
+      "NZ Herald (13 Dec 2026, Akira Ioane: Former All Black hit on head with bottle, retaliated with violence in Osaka attack)",
+      "RNZ (12 Dec 2026, NZ’s lamb crop nudges up as farmgate price recovers for wool and sheepmeat)",
+      "NZ Herald (12 Dec 2026, Counting sheep: Report reveals New Zealand’s sheep-to-human ratio)",
+      "RNZ Life (13 Dec 2026, Human babies are better than AI at learning language)"
+    ],
+    "qa_verified": true
+  }
+}
