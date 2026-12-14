@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-15",
+  "date": "2026-12-15",
+  "edition": "Issue 065: Day 37 of the great government hunt, a $7m database on an extended break, and a $1-a-year CEO still worth $111b",
+  "tagline": "Your 3-minute Tuesday: New Zealand is still waiting for a government (day 37 - pop the kettle on), NZQA unveils a $7 million database currently at peak paperweight, and Nvidia’s boss takes the world’s most expensive pay cut: all the way down to a dollar a year.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "politics",
+      "headline": "37 days without a government: Labour won the votes, National won the seats, and everyone lost the argument",
+      "summary": "New Zealand remains government-less 37 days after the election: Labour took the largest party vote (29.88% to 28.35%) but the overhang gave National more seats, leaving Opportunity’s seven MPs holding the balance - and Luxon’s Christmas deadline slipping.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand still has no government 37 days after voting closed - and Labour’s Chris Hipkins is not convinced his party actually lost the election. Official results declared on 27 November gave Labour the largest party vote at 29.88% against National’s 28.35%, yet National’s 42 electorate wins produced an overhang that delivered the right bloc more seats: National 40, ACT 13 and NZ First 12 (65 seats) versus Labour 36, Greens 17 and Te Pāti Māori 5 (58 seats) in a 130-seat Parliament. The Opportunity Party’s seven MPs now hold the casting vote. As of publication, Stuff’s own stolen-election-o-meter was sitting at 37 days, 14 hours and counting since the polls closed - officially enough time, per the widget, for 6.27 round trips to the Moon. Luxon’s target of a deal before Christmas is looking increasingly unlikely as negotiations drag on."
+        },
+        {
+          "kind": "banter",
+          "text": "Try explaining the numbers to a barista without sounding unwell: the party with the most votes can’t govern, the party with the most seats can’t govern either, and the seven MPs of a party nobody had heard of three years ago are now running the country’s longest job interview. Day 37. That’s 6.27 round trips to the Moon. We could have been there and back, and instead we’re still arguing about who gets the big chair. Stuff’s own poll asks “Did Labour lose the election?” - 6,144 votes, average answer: a shrug. Hipkins says arrogant, entitled billionaires quite possibly broke our electoral system; all we know for sure is the system has now been passed around so many times it looks like the office keyboard. Luxon wanted a government by Christmas; at this rate the Coalition of the Wilting will be announcing a cabinet just in time for Easter egg season. Somewhere in the Beehive a light is still on. Please keep it on. We’re not emotionally ready for the outcome."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff, 15 Dec 2026 (live politics coverage, “Hipkins not convinced Labour lost the election”; stolen-election-o-meter widget at 37 days 14h since voting closed, “enough time for ... 6.27 round trips to the Moon”; poll n=6,144, average 31/100). Official results declared 27 Nov 2026 (Stuff/Glenn McConnell, 10 Dec 2026, “Hipkins says overhang and enrolment law change broke our electoral system”): Labour 29.88% of party vote (36 seats) to National’s 28.35% (40 seats); Greens 17, ACT 13, NZ First 12, Te Pāti Māori 5, Opportunity 7; 130-seat Parliament with 66 needed to govern; right bloc 65, left bloc 58. National’s 42 electorate wins created the overhang. Hipkins told the Victoria University post-election conference that the billionaire-backed overhang strategy “quite possibly broke our electoral system” and argued for weighted votes to restore proportionality. Stuff, 15 Dec 2026: “Luxon’s Christmas deadline looks increasingly unlikely as coalition talks drag.”"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "Five years and $7m later, NZQA’s new database goes live - then immediately declares its finest feature is a hard pause",
+      "summary": "NZQA has paused use of its new $7m Qualifications and Credentials Repository barely three months after go-live, citing connection problems with its own website and tertiary portal - developer Ponteva insists it built exactly what was scoped.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand’s Qualifications Authority is not currently using a $7 million database it spent more than five years building. The Qualifications and Credentials Repository (QCR), designed as the authoritative source for every qualification, credential, programme and standard NZQA approves, went live at the end of September 2026 - but the authority told RNZ that when it switched the system on it found problems with how it connected to external systems, including NZQA’s own website and the portal used by tertiary institutions. We have paused use of the database while the problems are solved, NZQA said. The developer, Ponteva, countered that QCR was built to NZQA’s defined scope and went live in September 2026, with delivery and warranty obligations completed and the system handed over. NZQA had warned two years ago that its roughly 20-year-old legacy IT was becoming increasingly difficult and expensive to maintain."
+        },
+        {
+          "kind": "banter",
+          "text": "Somewhere in this saga is a masterclass in communication, and it’s that a $7 million database built over five years apparently needs less relationship counselling than NZQA and Ponteva do right now. He said: built to the defined scope. She said: it doesn’t connect to our website. The only certain winner is the committee now forming to review the review of the scoping document - findings due 2029, cost another $2 million, mandate to consult everyone except the database. It’s the government IT version of installing a brand-new kitchen and realising on the first night there’s no power point anywhere near the bench. The old system is too old to maintain. The new system is too new to use. Somewhere in the middle, the invoice was already paid. To be fair, QCR’s finest feature may be its composure: five years of high expectations and it simply refuses to be hurried into doing anything at all - which, frankly, puts it ahead of most of the public service."
+        },
+        {
+          "kind": "fact",
+          "text": "RNZ (John Gerritsen, 14 Dec 2026, “Tech problems stop NZQA from using new $7m database”): NZQA spent five-plus years and $7m developing the QCR; after go-live at the end of September 2026 the authority found problems connecting to external systems including nzqa.govt.nz and the portal for tertiary institutions, and said it had paused use of the database while the problems were solved. Developer Ponteva: “QCR was built to NZQA’s defined scope and went live in September 2026. After a successful go-live, Ponteva completed its delivery and warranty obligations and handed the system over to NZQA, which operates and supports QCR in-house.” NZQA had warned two years earlier that its legacy eQA system was increasingly difficult to maintain (earlier RNZ reporting)."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "finance",
+      "headline": "Jensen Huang’s salary is now US$1 a year - that’s 111 billion years before he earns back his net worth",
+      "summary": "Nvidia cut reinstated CEO Jensen Huang’s base salary to US$1 with no bonuses or new equity until 2028 after he resigned over a scandal involving a suspected spy affair; he forfeited about US$189m in stock - and remains worth an estimated US$111 billion.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Nvidia has cut chief executive Jensen Huang’s annual base salary to US$1 - a year - after reinstating him less than a fortnight after he resigned amid revelations of extramarital relationships, including with a former Megaspeed executive whom US officials have accused of links to Chinese intelligence (an allegation Beijing denies). In a securities filing, the chip giant said Huang - who forfeited about US$189 million in unvested stock when he stepped down on 11 November - will also receive no cash bonuses and no new equity awards until early 2028. His previous base salary was US$1.5 million, total compensation was US$49.9 million in fiscal 2025, and his stake in Nvidia is still worth an estimated US$111 billion. The same filings surfaced a new US Justice Department indictment alleging a Chinese businessman tried to smuggle Nvidia’s advanced chips to China on behalf of Megaspeed."
+        },
+        {
+          "kind": "banter",
+          "text": "Before anyone kicks off a Givealittle for Jensen Huang, the maths: at a dollar a year it would take him 111 billion years to earn back what he’s worth right now. That is so far past fine that it loops all the way back around to fine. So what is the dollar actually for? It’s a receipt. It’s the corporate version of hanging up and calling back. The CFO who ran the company while he was gone? Retention bonus, US$15 million. The general counsel who managed the fires? Also US$15 million. The bloke who lit the match? One whole dollar. It is the only compensation package in history where finance had to double-check the figure wasn’t a rounding error. Somewhere in payroll, a system designed for five-figure salaries is throwing an error at 1.00 - the one bug Nvidia hasn’t been able to fix. And if Nvidia does end up owing big fines over chip exports, at this rate they’ll offer to pay in the same spirit: US$1 now, goodwill never, handshake on delivery."
+        },
+        {
+          "kind": "fact",
+          "text": "Stuff business (Dec 2026, “Nvidia cuts Jensen Huang’s salary to US$1 a year”), corroborated by Guardian, BBC and NPR (9-10 Dec 2026) reporting on Nvidia’s SEC filings: Huang’s base salary cut to US$1; no cash incentives or new equity awards through early 2028; he forfeited ~US$189m in unvested awards on resigning 11 Nov 2026 and was reinstated about 12 days later after reported White House lobbying; prior base salary US$1.5m (FY2026) and total compensation US$49.9m (FY2025); net worth ~US$111bn per the Bloomberg Billionaires Index; Nvidia awarded CFO Colette Kress and general counsel Tim Teter US$15m retention bonuses each; a new US DOJ indictment alleges a Chinese businessman tried to smuggle Nvidia chips to China on behalf of Megaspeed, the customer once led by Alice Huang - the affair itself is Huang-acknowledged, and Beijing denies the intelligence-link allegations."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "Stuff (15 Dec 2026, live politics: “Hipkins not convinced Labour lost the election”; stolen-election-o-meter at 37 days)",
+      "Stuff / Glenn McConnell (10 Dec 2026, “Hipkins says overhang and enrolment law change broke our electoral system”)",
+      "Stuff (15 Dec 2026, “Luxon’s Christmas deadline looks increasingly unlikely as coalition talks drag”)",
+      "RNZ / John Gerritsen (14 Dec 2026, “Tech problems stop NZQA from using new $7m database”)",
+      "Stuff business (Dec 2026, “Nvidia cuts Jensen Huang’s salary to US$1 a year”)",
+      "Corroboration for Nvidia details: Guardian / BBC / NPR (9-10 Dec 2026) on Nvidia’s SEC filings"
+    ],
+    "qa_verified": true
+  }
+}
