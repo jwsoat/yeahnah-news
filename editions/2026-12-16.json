@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-16",
+  "date": "2026-12-16",
+  "edition": "Issue 066: Hackers queue at the back door, tennis runs on Filipino time, and Dionne Warwick finally puts the mic down",
+  "tagline": "Your 3-minute Wednesday: NEMA wants three days of toilet paper and a bucket if the cyber villains strike, the ASB Classic reworks its whole summer around one Filipina star's 5.30pm slot, and an 86-year-old icon says 'over and out' after 66 years of stages.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "tech",
+      "headline": "Busy week for retail hackers, so NEMA has told the country to prepare a 'cyber attack survival bucket'",
+      "summary": "Kiwis are told to stock three days of water, toilet paper and a big bucket as a run of cyber attacks hits Bunnings, Sleepstore and Kathmandu, and NEMA updates its guidance for surviving a major outage.",
+      "body": [
+        {"kind":"lead","text":"New Zealand has spent the week getting hacked, and the national emergency agency is now asking you to prepare for the apocalypse with a bucket. A wave of cyber attacks has hit retailers and government agencies in recent days - Bunnings confirmed Monday that more customer information was accessed, NZ retailers including Sleepstore and Kathmandu were caught in a breach of the third-party app Yotpo, and RNZ is tracking a running list of companies affected so far. On Tuesday, the National Emergency Management Agency (NEMA) updated its preparedness advice: households should keep enough water, long-lasting food, toilet paper, cash in small notes, and a 'large bucket to use as an emergency toilet' to get through at least three days without relying on shops or services. NEMA's advice points out that cyber incidents can knock out public transport, petrol stations and ticketing - think keeping the car reasonably fuelled or charged and having a plan to get home. Caretaker Security Minister Mark Mitchell has warned of the risks posed by AI-powered cyber attacks on critical systems."},
+        {"kind":"banter","text":"Let's take stock: in one week hackers moonwalk through the country's retail and government systems, and the official response is to tell us all to buy a bucket and keep some cash under the mattress. At no point does anyone stop to suggest the companies collecting our data might - we don't know - patch a thing? No. It's now on you to build a three-day bug-out kit so that when the office coffee machine refuses to talk to the payroll system, you'll at least be warm and have somewhere to sit. The most on-brand part is the emergency toilet: because when a cyber attack takes down the supermarket, what New Zealand really needs is a large bucket and a can of beans, not, say, a functioning IT budget. We have gone from 'the internet is down, guess we'll read a book' to 'the internet is down, break out the survival bucket.' Somewhere between Bunnings and Kathmandu, the national threat model quietly upgraded from 'the printer threw itself in the bin' to 'we have a designated bucket.' Please wash it first."},
+        {"kind":"fact","text":"Source: NEMA advice reported by RNZ (15 Dec 2026, 'Toilet paper, cash and water: What households should have ready for a tech outage') and NZ Herald (15 Dec 2026, 'Nema tells Kiwis to prepare three days' worth of water, toilet paper, cash in case of major cyber attack'): households should be self-sufficient for at least three days without relying on shops or services, covering water, long-lasting food, toilet paper, a large bucket for an emergency toilet, and small-denomination cash; cyber incidents can affect public transport, petrol stations and ticketing; keep the car fuelled or charged and have a plan to get home. NZ Herald notes Bunnings was the latest in a slew of attacks. RNZ Business (16 Dec 2026) lists affected companies including Sleepstore and Kathmandu via third-party app Yotpo, with a running tracker of NZ cyber breaches."}
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "sport",
+      "headline": "ASB Classic bends the whole summer to give Alexandra Eala a guaranteed 5.30pm slot",
+      "summary": "World No.15 Alexandra Eala of the Philippines is so big with her home fans that ASB Classic organisers locked her opening match to a guaranteed 5.30pm on 5 January - 18 days before the draw, an 'unusual' move in a sport ruled by uncertainty.",
+      "body": [
+        {"kind":"lead","text":"A tennis tournament has done something almost unheard of: it promised a fan-favourite a guaranteed time slot almost three weeks before the draw. The ASB Classic confirmed its 32-strong women's and 28-strong men's fields on Wednesday, led in the women's event by defending champion Elina Svitolina alongside Iva Jovic and world No.15 Alexandra Eala of the Philippines. Tournament director Nicolas Lamperin said Eala's pulling power with Filipinos - including Auckland's large Filipino community - was so strong that he asked her when she wanted to play and locked her opening match to 5.30pm on 5 January, 18 days before the women's event starts on 2 January. 'We believe this is one of the issues that tennis has around the world. You never know when such a player is going to play on what day,' Lamperin said. When Eala played in Auckland in 2026 she drew huge crowds en route to the semi-finals; this year she won her first WTA singles title and her home match in the Philippines drew more than 30,000 spectators."},
+        {"kind":"banter","text":"Let's be real about what just happened: a global tennis tournament has reorganised its entire summer around making sure one player's fans can definitely get the time off work. Not the world No.1. Not the defending champion. The player whose biggest weapon is, apparently, that your mum in Otara and her cousin in Manila will clear their calendars the second they hear a time. 'You never know when such a player is going to play,' says tennis - a sport whose entire history is built on the certainty of uncertainty. Not anymore. If you're Alexandra Eala you don't just get a seeded spot, you get a guaranteed 5.30pm kickoff and the tournament director personally asking 'So when would suit?' It's the most efficiently scheduled crowd-puller tennis has ever tried, and frankly it's a masterclass in supply and demand that every other seeding meeting should take notes from. The ASB Classic has learned what the rest of the world already knew: you don't fight a tsunami of passionate Filipinos with a fixture list. You just put it in the diary and book a bigger grandstand. Diaries out: 5.30pm, 5 January, Stanley Street. The bucket can wait until Thursday."},
+        {"kind":"fact","text":"Source: RNZ / Felicity Reid (16 Dec 2026, 'Alexandra Eala's Auckland appeal prompts unusual ASB Classic scheduling move'): tournament director Nicolas Lamperin confirmed Eala's opening match for 5.30pm on 5 January, 18 days before the women's draw on 2 January, citing her pull with Filipinos; world No.15 Eala is described as a 'WTA fan favourite'; her match against Indonesia's Janice Tjen in the Philippines drew a record second-highest women's-match attendance of more than 30,000. Corroboration: ASB Classic (27 Oct 2026) - Eala, 21, top-20 ranked after winning her first WTA singles title in 2026, has more than 2 million Instagram and nearly 900,000 TikTok followers; reached the semi-finals in Auckland in 2026. Women's entry list led by Svitolina (UKR), Jovic (USA) and Eala (PHI)."}
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "entertainment",
+      "headline": "Dionne Warwick retires at 86: 'close to 66 years on these boards and my feet are getting a little tired'",
+      "summary": "Five-time Grammy winner Dionne Warwick, 86, retires from performing after almost 66 years on stage, signing off with 'thank you very, very much' and 'over and out' following mobility issues and emergency leg surgery.",
+      "body": [
+        {"kind":"lead","text":"Dionne Warwick, the five-time Grammy winner behind 'I Say a Little Prayer' and 'That's What Friends Are For', has retired from performing after almost 66 years. In a farewell message to fans the 86-year-old said: 'It's been close to 66 years that I have been walking on those boards called the stage. And my feet are getting a little tired, and anyway, I think it's about time now for me to say thank you very, very much.' She signed off 'Over and out.' The announcement comes just over two months after she cancelled a Carnegie Hall charity performance on 11 October over mobility issues, and follows emergency leg surgery last year that forced several show cancellations. Warwick said the pain in her leg and foot would not let her stand or walk at the time, though her representative days later said she was 'feeling much better.'"},
+        {"kind":"banter","text":"Officially, the greatest thing about this retirement announcement is that a woman who sang 'I Say a Little Prayer' for 66 years finally says the little prayer herself: it's for her own feet, and frankly they've earned it. Sixty-six years. That is not a career, that is a public service commitment to a different century. She has been walking on boards since before most of our parents were born, and the only thing tired is the feet - the voice clearly reported for duty anyway. We love that she did not do the standard 'it's not quite goodbye' celebrity exit. She said 'thank you very, very much' and 'over and out,' like a DJ wrapping the world's longest, smoothest shift. And let's appreciate the small mercy: the woman who survived the montage at the start of every wedding film is telling us she would rather have a cup of tea than a stage. She even specified what she does not want to fill the time with - 'not Emily in Paris.' A legend with standards right to the end. 'Over and out' indeed. Take the prayer, take the feet, definitely take a rest."},
+        {"kind":"fact","text":"Source: NZ Herald (16 Dec 2026, 'Dionne Warwick retires from performing after nearly 66 years'): Warwick, 86, a five-time Grammy winner known for 'I Say a Little Prayer' and 'That's What Friends Are For', announced her retirement 'after almost 66 years' of performing and said her feet were 'getting a little tired'. She cancelled a Carnegie Hall charity performance (Deborah Silver and Fabulous Friends ALS benefit) on 11 October over mobility issues, citing pain in her leg and foot and an inability to stand or walk; her representative later told People she was 'feeling much better'. She underwent emergency leg surgery the previous year that forced show cancellations, telling fans she was rushed to hospital on the day she was due to fly to the UK for the Soul Town Festival in Kent. Tributes led by a fan account, the 'Dionne Warwick Archive', per the NZ Herald post."}
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (15 Dec 2026, 'Toilet paper, cash and water: What households should have ready for a tech outage')",
+      "NZ Herald (15 Dec 2026, 'Nema tells Kiwis to prepare three days' worth of water, toilet paper, cash in case of major cyber attack')",
+      "RNZ Business (16 Dec 2026, cyber breach tracker; NZ retailers Sleepstore/Kathmandu via third-party app Yotpo)",
+      "RNZ / Felicity Reid (16 Dec 2026, 'Alexandra Eala's Auckland appeal prompts unusual ASB Classic scheduling move')",
+      "ASB Classic (27 Oct 2026, 'Filipino global tennis sensation Eala returns to the ASB Classic')",
+      "NZ Herald (16 Dec 2026, 'Dionne Warwick retires from performing after nearly 66 years')"
+    ],
+    "qa_verified": true
+  }
+}
