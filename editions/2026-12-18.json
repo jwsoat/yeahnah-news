@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-18",
+  "date": "2026-12-18",
+  "edition": "Issue 067: Europe clocks TikTok's slot machine, the Christmas almonds quietly slim down, and a Perth recluse gets a Grammy invite",
+  "tagline": "Your 3-minute Friday: the EU fines TikTok a record euro 1.9 billion for scroll-holes that eat your sleep, Nestle's Scorched Almonds get a shrinkflation makeover a week out from Christmas, and Kevin Parker's hermit-core banger with JENNIE becomes the song the whole internet can't stop chewing.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "tech",
+      "headline": "Europe fines TikTok euro 1.9 billion for building a slot machine that lets your kids scroll at 3am",
+      "summary": "The EU hits TikTok with a record fine over its addictive design and orders it to kill the infinite scroll and autoplay that keep users - including 15% of minors spending 4+ hours a day - stuck on autopilot.",
+      "body": [
+        {"kind":"lead","text":"Europe has fined TikTok a record euro 1.9 billion (about two billion dollars) and ordered it to dismantle the design features regulators say make the app deliberately addictive. The European Commission, enforcing its Digital Services Act, told the platform that infinite scroll, default autoplay and highly personalised feeds reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage. Tech commissioner Henna Virkkunen said TikTok functions like a slot machine that even minors can access 24/7. The Commission said 15% of children using the platform spend more than four hours a day on it, and ordered TikTok to disable infinite scroll and default autoplay, add night-time curfews and mandatory screen breaks for young users, and reduce push notifications. TikTok, which has about 189 million users in the EU, said it strongly disagrees and will appeal; it has until the end of May 2027 to submit a plan and is also under a separate probe into its rabbit-hole recommendation feed."},
+        {"kind":"banter","text":"Let's break the awkward silence. The official score is: a tech company designed a genuinely excellent time-killing machine, and the only thing expensive about it is the fine for admitting it. A record fine because the app is too good at what it does - and the too-good part is literally just a feed that never ends and videos that play themselves. The EU commissioner gave us the line of the year: it's a slot machine minors can access 24/7. And the fix is not stop making it a slot machine; it's please add a curfew and a little pop-up asking if you're sure. We'd love to see the slide deck. Now, when a teenager scrolls past midnight, a cartoon owl gently suggests sleep. That'll definitely win against one more 15-second video of a man explaining how to season a cast-iron pan. The genuinely funny part? TikTok's screen-time tools already exist - they just sit there quietly while the infinite feed does the real talking, like a bucket of water next to a raging fire. New Zealand hasn't had to park a fine like that on the table yet, but if you ever need to feel better about your own doomscrolling, remember: the app was engineered by people who discussed how best to keep you there. It's not your willpower that's broken, it's their business model. The owl may not save you - but knowing they had to pay for it helps."},
+        {"kind":"fact","text":"Source: European Commission decision reported by AP (17 Dec 2026), BBC (17 Dec 2026) and POLITICO (17 Dec 2026): record 1.91 billion-euro penalty, largest ever under the 2022 Digital Services Act; TikTok has about 189 million EU users; blocked features include infinite scroll, default autoplay, hyper-personalised feeds and excessive push notifications; requirement for a night-time curfew and mandatory breaks for minors; 15% of minors spend 4+ hours a day on the platform; TikTok breached DSA Articles 34 and 35; action plan due by end May 2027 with daily penalties of up to 5% of global daily turnover for non-compliance; TikTok says it will appeal. Finance Minister comment in leader not included."}
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "consumer",
+      "headline": "Nestle shrinks Scorched Almonds by a quarter and calls it ongoing cost pressures",
+      "summary": "Consumer NZ flags shrinkflation on the iconic Christmas treat: the 240g box is now 180g and the price only eased from $10.70 to $9.50, leaving fans paying 18% more per 100g a week out from 25 December.",
+      "body": [
+        {"kind":"lead","text":"The iconic Christmas bribe has had a makeover, and it's not the festive boutique size you hoped for. Nestle's Scorched Almonds - marketed as the perfect little gift - quietly shrank from a 240g box to 180g this year, while the recommended price dropped from $10.70 to just $9.50. Consumer NZ chief executive Jon Duffy called it a classic case of shrinkflation: the box got 25% smaller but the price only fell 11%, which means people are actually paying 18 percent more per 100g. Nestle said the change was a response to ongoing cost pressures and stressed that while the box changed, the recipe hadn't. Marketing professor Bodo Lang noted the backlash was so strong because scorched almonds carry real emotional currency - people don't buy products for what they do, but for what they mean - and called them an important part of Christmas for some. A week out from 25 December, shoppers on Wellington streets told RNZ the new box held significantly less, one called the change crap, and another called it a Kiwi staple falling victim to shrinkflation."},
+        {"kind":"banter","text":"Let's take a moment to appreciate the sheer audacity of the official explanation. The box got a quarter smaller and the price barely nosedived, and the grown-ups in the corner office have decided the tagline is: ongoing cost pressures. Not a typo. Not we streamlined the almonds for efficiency. No - the same companies that love to announce a new, bigger size truly never, ever herald a smaller one, as the marketing professor gently pointed out. They will tell you about a new recipe at volume eleven, but a box that has quietly shed 60 grams gets the press treatment of a state secret. Yet here's the detail that should send a shiver through the whole boardroom: for the first time in a decade, New Zealand has a viable economic simulation of how the housing market works, and it comes in a Christmas box - less product for only slightly less money, and everyone is expected to just be grateful it wasn't more. The irony is that scorched almonds have been so much a part of Christmas that people are genuinely upset a quarter of their box vanished, which means Nestle's real mistake wasn't the idea of saving money, it was choosing the one product in the shop we all measure in handfuls. Sincere advice for every gifter this year: keep the box, buy two, and for the love of everything put a few almonds back in for the children. They deserve better. We all do."},
+        {"kind":"fact","text":"Source: RNZ / Consumer NZ (17 Dec 2026): the 240g box was downsized to 180g in May, with the recommended price dropping from $10.70 to $9.50; Consumer NZ CEO Jon Duffy said the box decreased 25% while the price only dropped 11%, meaning customers were paying 18 percent more per 100g; Nestle cited ongoing cost pressures and said the recipe was unchanged; marketing professor Bodo Lang said companies are quick to disclose size increases but never herald reduced sizes."}
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "entertainment",
+      "headline": "Tame Impala's Perth recluse collides with a BLACKPINK star, and the Grammys notice",
+      "summary": "The banger Dracula - Kevin Parker's track about a recluse finding comfort in the dark, remixed with JENNIE - is nominated for Record of the Year and Best Pop Duo/Group Performance at the 2027 Grammys.",
+      "body": [
+        {"kind":"lead","text":"Kevin Parker - the Perth musician who performs as Tame Impala and is famous for rarely leaving the house - is having a big month at the Grammys. His collaboration with JENNIE of BLACKPINK, Dracula, was on Friday nominated for Record of the Year and Best Pop Duo/Group Performance at the 69th Annual Grammy Awards, while Parker's fifth album Deadbeat picked up a Best Dance/Electronic Album nod. Dracula began as the third single from Deadbeat, a disco-tinged electropop track about a recluse finding comfort in the dark, and became the first Tame Impala song to reach the Billboard Hot 100. In February 2026 Parker released a remix with JENNIE adding new vocals and a verse; it set off a viral TikTok trend, peaked at No. 3 on the Hot 100 - giving both artists their first US Top 10 - and spent more than 16 weeks in the Top 10. It is the first Record of the Year nomination for both Tame Impala and JENNIE."},
+        {"kind":"banter","text":"Let's process the plot of this one, because it is magnificent. The man who built a career on music that sounds like it was recorded from inside a warm, cosy, no-phones-purlease cave has written a song about a recluse finding comfort in the dark, and now the whole exterior-facing apparatus of show business is asking him to a party. Kevin Parker is nominated for Record of the Year, which is the industry equivalent of the postman poking his head in and saying have you considered going outside, big guy? There is no angle of this that is not funny. A song that is literally about hiding from the world became the soundtrack to 16 weeks of the entire world's algorithm feeding on it - the same infinite-scroll slot machine Europe just had words with in today's first story. You will not find a tighter thematic loop in a single edition. But the real gift is the remix math: a man who famously stays in and a woman with one of the loudest fandoms on earth - and the collision resulted in a No. 3 hit and a Grammy nod. So the lesson stands: even the most committed do-not-disturb sign, if you place it next to someone with JENNIE-level reach, comes with a nomination. Somewhere in Perth he has apparently accepted the award news the way he accepts most things - by staying inside and getting back to work. Genuinely the most private, introvert-coded victory lap in pop history. We're here for it, Dracula. Bite your own neck."},
+        {"kind":"fact","text":"Source: Recording Academy / grammy.com (17 Dec 2026, 69th Annual Grammy Awards nominations): Dracula by Tame Impala With JENNIE is nominated for Record of the Year and Best Pop Duo/Group Performance (producers Sarah Aarons & Kevin Parker), and Tame Impala's Deadbeat is nominated for Best Dance/Electronic Album; the ceremony is scheduled for Sunday 7 Feb 2027; Dracula is described as a disco-tinged electropop track about a recluse finding comfort in the dark, the first Tame Impala song to reach the Billboard Hot 100; the Feb 2026 JENNIE remix added new vocals and a verse, set off a viral TikTok trend, peaked at No. 3 on the Hot 100 and spent more than 16 weeks in the Top 10; first Record of the Year nomination for both artists."}
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "AP (17 Dec 2026, TikTok fined $2 billion as EU targets features that keep users scrolling)",
+      "BBC (17 Dec 2026, TikTok fined euro 1.9bn and told to stop addictive features)",
+      "POLITICO (17 Dec 2026, EU slaps TikTok with record fine over addictive design)",
+      "RNZ / Consumer NZ (17 Dec 2026, Iconic Nestle's Scorched Almonds hit by shrinkflation)",
+      "Recording Academy / grammy.com (17 Dec 2026, 69th Annual Grammy Awards nominations)"
+    ],
+    "qa_verified": true
+  }
+}
