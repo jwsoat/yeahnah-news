@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "edition": "Issue 072: rain and Kyle Jamieson hand the Black Caps the upper hand at the MCG, a $17.3m pay packet breaks the CEO spreadsheet, and a Dutch court tells Meta its glasses are too sneaky",
+  "tagline": "Your 3-minute Sunday: a soggy Melbourne grounds the Boxing Day Test but the Black Caps hold a 1-0 lead and the smiles, New Zealand's best-paid boss smashes every record in the book on a $17.3m payday, and a Dutch court orders Meta to stop selling glasses that can film you without asking.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Rain keeps the Boxing Day Test honest: Black Caps reduce Australia to 81-3 as Kyle Jamieson reaches 100 wickets",
+      "summary": "Only 29 overs of play were possible on a damp day one at the MCG, but the Black Caps made them count — Kyle Jamieson taking the prized scalp of Travis Head on his way to 100 Test wickets as Australia stumbled to 81-3 and the second day dawns with New Zealand, leading the four-Test series 1-0, the happier side.",
+      "body": [
+        {"kind":"lead","text":"Rain interrupted play again on the opening day of the Boxing Day Test at the Melbourne Cricket Ground, with the Black Caps and Australia calling stumps early after just 29 of a possible 90 overs. Australia finished their first innings 81/3. New Zealand claimed the prized wicket of Travis Head — a centurion in the second Test in Adelaide — when he edged Kyle Jamieson to skipper Tom Latham in the slips. Jamieson's two wickets carried him to 100 Test wickets, while Latham took the field for his 100th Test. Play resumes Sunday. New Zealand hold a 1-0 lead in the four-Test series, meaning any weather intervention works in their favour on the bigger picture."},
+        {"kind":"banter","text":"There is a law of Boxing Day cricket in this country older than the over-rate: no matter how many years pass, the highlight reel from Melbourne will always open with two men in hi-vis wheeling a tarp and a commentator saying the words drizzling rain. This year the weather is not a villain, it is an employee of the Black Caps. Only 29 overs bowled, Australia 81/3, and the most damaging thing Kyle Jamieson did to the home side was turn up. There is a symmetry to the whole thing a New Zealander can savour: the Australians spent Christmas begging their bowlers to get fit, and Melbourne's answer was a light shower and a stiff left-arm fast bowler you cannot postpone. The punch lands on the rain-radar-watching ritual and a home attack that could not buy a full day's play — not on anyone holding a bat."},
+        {"kind":"fact","text":"Source: RNZ (26 Dec 2026), Melbourne rain stalls Black Caps progress in Boxing Day test, and RNZ Live (26 Dec), Black Caps v Australia third test, day one. With rain again interrupting play, Australia were 81/3 at the early stumps after 29 of 90 possible overs; Travis Head, a centurion in the Adelaide Test, was out edging Kyle Jamieson to Tom Latham in the slips; Jamieson's wickets completed 100 Test wickets circa Latham's 100th Test — cross-checked against cricket.com.au match report (26 Dec): only 29 overs possible in front of an 83,620 crowd, Australia 81-3 (Head 48; Jamieson 2-37, Henry 1-20). New Zealand lead the four-Test series 1-0 after the Adelaide win."}
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "business",
+      "headline": "The $17.3m pay packet that broke the spreadsheet: Gentrack's Gary Miles sets a NZ record for a listed-company boss",
+      "summary": "The NZ Herald's annual CEO pay survey recorded $141.4m paid to the chief executives of New Zealand's largest listed companies, up 16% — driven almost entirely by Gentrack's Gary Miles pocketing a record $17.3m, the largest pay packet earned by a boss of an NZX-listed company, more than double the previous high.",
+      "body": [
+        {"kind":"lead","text":"New Zealand's best-paid corporate boss now earns a sum big enough to break a survey's spreadsheet. The NZ Herald's annual CEO pay review, built from disclosures in listed companies' annual reports, found $141.4m was paid to the chief executives of the country's largest listed companies in the 2025 financial year — an average of $2.72m each, up 16% on the year before. But that acceleration is almost entirely explained by one pay packet: Gentrack chief executive Gary Miles earned a record $17.3m for the year, made up of about $16.35m in shares from a long-term incentive scheme on top of a base salary near $900,000. It is the largest remuneration ever disclosed by a boss of an NZX-listed company, almost $10m clear of second place and more than double the previous record. A separate $4.1m retirement payment to outgoing Heartland Group boss Jeff Greenslade — who stepped down in 2024 — was the other big outlier."},
+        {"kind":"banter","text":"The best-named statistic in all of business journalism this year is the one the NZ Herald's analyst used when the number would not fit the running total: the $17m boss who broke the spreadsheet. When your salary does not break the budget, it breaks the tool we use to count how far it has outrun everyone else's. One boss took home in a year what most of the country could not spend in several lifetimes, largely via vesting shares in a company he joined in 2020, while the same newspaper edition will also tell you about the everyday cost-of-living squeeze. The joke lands on the absurd arithmetic of executive incentive schemes, not on any individual relying on a wage — and especially not on the accountant staring at a column that suddenly owes a workmate the GDP of a small island."},
+        {"kind":"fact","text":"Source: NZ Herald (annual CEO Pay Survey, republished 2026), New Zealand's highest-paid CEOs: a 17m payday smashes records, plus NZ Herald (Dec 2025), Gentrack CEO Gary Miles sets NZ record with a 17.3m pay packet. The survey, compiled from annual-report disclosures of listed companies, recorded $141.4m paid in FY2025 to 51 CEOs averaging $2.72m each, up 16% year-on-year; Gary Miles' $17.3m comprised ~$16.35m of vested long-term-incentive shares, an $898,000 base salary and $49,000 superannuation, and was more than double the previous record (Ebos' John Cullity, $8.4m in FY2023). A separate $4.1m retirement payment went to former Heartland Group boss Jeff Greenslade, who had retired in September 2024. Median NZX CEO pay was ~$1.09m per NZX CEO Pay Report 2026."}
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "tech",
+      "headline": "A Dutch court tells Meta its nose-cam glasses are too sneaky: sales halted over covert-filming fears",
+      "summary": "The Amsterdam District Court ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling the discreet devices enable covert filming and violating privacy — and barred Meta from using recordings of Dutch residents to train AI, under penalty of 100,000 euros a day.",
+      "body": [
+        {"kind":"lead","text":"Meta has been ordered to immediately stop selling its camera-equipped smart glasses in the Netherlands. The Amsterdam District Court granted an interim ruling on Thursday after legal action by Dutch consumer and digital rights groups, finding the devices' resemblance to ordinary glasses — combined with inadequate lights showing when they are recording — increased the risk of people being filmed without their knowledge, and could make people behave differently in public. The court also barred Meta from processing recordings of people living in the Netherlands or using them to train AI models. Meta faces penalties of 100,000 euros (about $107,000) per day from 18 January, up to a maximum of 10 million euros, if it fails to comply. Meta said it would appeal, arguing the ruling rested on an incorrect assessment of its privacy protections."},
+        {"kind":"banter","text":"There is a sentence buried in the Dutch court's reasoning that deserves a round of applause: the judge noted that because of these glasses, people can no longer be sure that an ordinary-looking pair of glasses is actually ordinary. Congratulations, Meta — you have done what no villain ever managed, you have made a pair of prescription specs the subject of reasonable suspicion. The courtroom has effectively ruled that surveillance is not on our faces, it is in them, in tiny LEDs you have to squint for, and suddenly every uncle in the country with free bifocals from the chemist is getting looked at sideways. The punch is aimed squarely at the absurdity of building a camera into something so unremarkable that nobody knows to ask for consent — never at anyone on the street just trying to see."},
+        {"kind":"fact","text":"Source: RNZ world desk (27 Dec 2026), Meta ordered to halt sales of smart glasses in the Netherlands, cross-checked against Reuters (via CNBC and DW, 24 Dec) and Al Jazeera (24 Dec). The Amsterdam District Court's interim ruling, in a case brought by Dutch consumer association Consumentenbond and digital-rights groups Offlimits and The Firewall, requires Meta to stop selling the camera-equipped glasses in the Netherlands and to stop processing recordings of Dutch residents or using them to train AI; non-compliance carries daily penalties of 100,000 euros from 18 January capped at 10 million euros; Meta said it would appeal. The court's summary said the glasses' discreet design and an insufficiently reliable recording light enabled covert filming."}
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ (26 Dec 2026): Melbourne rain stalls Black Caps progress in Boxing Day test - rain stops play, Australia 81/3, Jamieson takes Head's wicket (cross-checked with cricket.com.au match report)",
+      "RNZ Live (26 Dec): Black Caps v Australia third test day one - Jamieson returns, Latham's 100th Test, rain-affected early stumps",
+      "NZ Herald CEO Pay Survey (FY2025, republished 2026): 141.4m paid to 51 CEOs of largest listed companies, up 16%; Gentrack's Gary Miles record 17.3m; plus NZ Herald (Dec 2025) Gentrack CEO Gary Miles sets NZ record",
+      "RNZ/Reuters/AFP (24-27 Dec): Meta ordered to halt smart glasses sales in Netherlands - Amsterdam court, covert filming, AI-training ban, 100k-euro/day penalties (cross-checked with Reuters via CNBC and Al Jazeera)",
+      "Note: stuff.co.nz returned a blocked/nav-only page this run, so rnz.co.nz and nzherald.co.nz served as trending context with RNZ/NZ Herald/Reuters primary for all facts. Sober tragedies (West Melton/Canterbury wildfire evacuations, police shooting near Warkworth, Rotorua house fire death) correctly skipped as sole framing."
+    ],
+    "qa_verified": true
+  }
+}
