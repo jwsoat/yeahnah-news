@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-28",
+  "date": "2026-12-28",
+  "edition": "Issue 073: the nightwatchman becomes a cult hero as the Black Caps close in on a 41-year first, somebody pops a police computer over the Christmas ham, and a gold clam the size of a thumbnail outwits all of New Zealand's biosecurity",
+  "tagline": "Your 3-minute Monday: the beige brigade roars for nightwatchman Michael Rae as the Black Caps end day two 109-3 and eye a first Test-series win in Australia since 1985, RNZ reveals a police computer system was hacked on Christmas Eve, and a freshwater clam in Lake Tarawera confirms it cannot be evicted.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "The beige brigade's boy wonder: nightwatchman Michael Rae becomes a cult hero as Black Caps close in on a 41-year first",
+      "summary": "After rain-wrecked day one gave way to sunshine, New Zealand rolled Australia for 228 and Rachin Ravindra took 4-14, before nightwatchman Michael Rae survived a tense final over to leave the Black Caps 109-3 at stumps, trailing by 119 and within sight of a first Test-series win in Australia for 41 years.",
+      "body": [
+        {"kind":"lead","text":"New Zealand can taste hockey-stick history at the Melbourne Cricket Ground. After a rain-soaked day one, the Black Caps did all the damage on day two, dismissing Australia for 228 in their first innings with Rachin Ravindra taking 4-14 and Pat Cummins defiant 58 ending as the hosts once again stumbled. When New Zealand replied, Devon Conway's 47 anchored a 56-run opening stand with captain Tom Latham (29) before Australia fought back with three late wickets to leave the visitors 109-3 at stumps, trailing by 119 runs. The final word belonged to nightwatchman Michael Rae, unbeaten on five after seeing off Scott Boland's last over. New Zealand, already 1-0 up in the four-Test series, now have a first series victory on Australian soil in 41 years within reach."},
+        {"kind":"banter","text":"The nightwatchman is the most dramatic non-role in sport: a bowler sent in with twenty minutes left so none of the good batsmen have to face the dodgy last overs, then treated like a war hero for the crime of still being alive at the tea break. Michael Razor Rae inherited the job, survived seventeen grinning, net-worth-shortening deliveries from a fired-up home attack, and the travelling beige brigade roared as if he had just cleared the harbour bridge at 3am. Australia responded with three late wickets and plenty of hustle, but the loudest ovation of the afternoon went to a man whose actual job is deciding whether the ball is coming back at his ribs. The joke lands on cricket's beautiful sacrificial-lamb ceremony and a home side's brittle batting, never on anyone who took the field."},
+        {"kind":"fact","text":"Source: RNZ / Reuters, 27 Dec 2026, 'Black Caps dominate day two in Melbourne, Australia's batting woes continue', cross-checked with the NZ Herald's 'Boxing Day test: Late wickets see Australia roar back' (Alex Powell in Melbourne) and Nine's day-two recap. Australia, resuming at 81-3 from day one's 29 overs, were bowled out for 228 (Cummins 58), Ravindra the pick with 4-14. New Zealand replied to reach 109-3 at stumps (45 overs), trailing by 119: Conway 47 off 108, Latham 29, with three late wickets (Nicholls for 5, Conway caught behind off Boland with Carey standing up, plus a third); nightwatchman Michael Rae finished unbeaten on 5 off 17 balls. New Zealand lead the four-Test series 1-0."}
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "The worst Christmas gift of all: RNZ reveals a police computer system was hacked, and some information got out",
+      "summary": "New Zealand Police confirmed to RNZ that one of the force's externally provided computer systems was hacked on Christmas Eve, with attackers retrieving some information before the vendor and Police's Cyber Security Centre contained the intrusion, while core operational systems were not affected and the nature of the data taken is still being confirmed.",
+      "body": [
+        {"kind":"lead","text":"New Zealand Police have confirmed a computer system was hacked on Christmas Eve, with attackers retrieving some information before the intrusion was shut down. In response to questions from RNZ, police chief information officer Matt Winter said suspicious activity was first noticed on one of the force's externally provided systems. The vendor, in conjunction with our Cyber Security Centre, shut down the target system and contained the attack, Winter said. We believe we stopped this attack early but that the attackers managed to retrieve some information in that time. Police are working to confirm the nature of the information and stressed their core operational systems were not affected."},
+        {"kind":"banter","text":"There is a particular species of irony that only shows up on a public holiday. The New Zealand Police, the force whose social feeds spend the rest of the year telling the rest of us to lock our accounts, change our passwords and never click the dodgy link, spent Boxing Day quietly discovering that somewhere down the tinsel, somebody had clicked one anyway. Nobody who works to defend these systems gets a joke at their expense; the punch is aimed squarely at the phrase externally provided system, which has the energy of that was a vendor thing, technically, and at the seasonal timing of every hack apparently preferring to wait until the roster is at holiday strength. The gag is cybersecurity theatre, not the people defending it."},
+        {"kind":"fact","text":"Source: RNZ, Sam Sherwood, 27 Dec 2026, 'Hackers retrieve information in attack on police system' (police chief information officer Matt Winter's responses), cross-checked against the RNZ homepage listing and Stuff's latest-news index (27 Dec). Suspicious activity was noticed on Christmas Eve on one of the force's externally provided systems; the vendor, with Police's Cyber Security Centre, shut down and contained the attack. Police state the attack was stopped early but that some information was retrieved; the nature of the information is still being confirmed. Core operational police systems were not affected."}
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "environment",
+      "headline": "The clam that beat us all: invasive gold clam in Lake Tarawera cannot be eradicated, and your swimsuit might be involved",
+      "summary": "Biosecurity New Zealand has confirmed an invasive freshwater clam (Corbicula fluminea) discovered in Lake Tarawera near Rotorua cannot be eradicated, and has slapped movement restrictions across all 14 Te Arawa lakes, with microscopic larvae able to hitch a ride in boats, kayaks and even a swimsuit.",
+      "body": [
+        {"kind":"lead","text":"New Zealand's biosecurity has met its match in a shellfish the size of a thumbnail. Biosecurity New Zealand confirmed an invasive freshwater clam, Corbicula fluminea, known as the gold clam or Asian clam, has been discovered in Lake Tarawera near Rotorua, and that there is currently no way to eradicate it from a lake that large. Because the pest had been contained to the Waikato River for three years, the discovery is a significant blow. In response the agency has cracked down on all 14 Te Arawa lakes under a new Controlled Area Notice: boats, kayaks and recreational gear used in one lake can no longer be moved to another waterway for 30 days, and gear from affected Waikato reaches is barred from the lakes. Acting director of pest management Catherine Duthie noted the larvae are microscopic and can attach to anything, including a swimsuit."},
+        {"kind":"banter","text":"Forget border control's seasonal paranoia about the family in lane three: the new irregular migrant is a freshwater shellfish that moved in while nobody was watching and now cannot be evicted, legally or otherwise. The detail that will haunt every beach trip for the rest of summer is that the larvae are microscopic and your swimming togs are apparently now a luxury freight service. Somewhere out there is a perfectly innocent paddler who will spend January being treated like a maritime drug mule because their kayak once drifted past Tauranga. The punch is at the absurdity of a bivalve outmanoeuvring an entire national biosecurity apparatus and at the comedy of a swimsuit doubling as a smuggling vessel, never at boat owners, lake users or holidaymakers dealing with a genuine, un-fun headache."},
+        {"kind":"fact","text":"Source: RNZ, 27 Dec 2026, 'Invasive freshwater clam found in Lake Tarawera cannot be eradicated', cross-checked against the Ministry for Primary Industries media release 'New protections to prevent invasive freshwater clam spreading from Lake Tarawera'. Biosecurity NZ confirmed Corbicula fluminea has been found in Lake Tarawera and cannot be eradicated from a large lake; the pest had been contained to the Waikato River for three years. A new Controlled Area Notice replaces existing controls across all 14 Te Arawa lakes; restrictions (effective 23 December, reviewed end of January) bar moving boats, kayaks, watercraft and recreational gear between lakes for 30 days, and prohibit gear used in affected Waikato reaches from entering the lakes. Acting director of pest management Catherine Duthie said larvae are microscopic and can attach to gear or a swimsuit."}
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ / Reuters (27 Dec 2026): Black Caps dominate day two in Melbourne, Australia's batting woes continue; cross-checked with NZ Herald (Alex Powell in Melbourne) and Nine day-two recap",
+      "RNZ (27 Dec 2026): Hackers retrieve information in attack on police system (Sam Sherwood), police CIO Matt Winter; cross-checked with Stuff latest-news index",
+      "RNZ (27 Dec 2026): Invasive freshwater clam found in Lake Tarawera cannot be eradicated; cross-checked with MPI media release",
+      "Note: all three allowed sources reachable this run; RNZ served as primary for every fact, with NZ Herald, Reuters via RNZ, Nine, Stuff and MPI as cross-checks and trending context. Sober tragedies skipped as sole framing: West Melton/Canterbury wildfire, Australian tsunami deaths, Warkworth police shooting, Karapiro crash, water deaths."
+    ],
+    "qa_verified": true
+  }
+}
