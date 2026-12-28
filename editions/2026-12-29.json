@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-29",
+  "date": "2026-12-29",
+  "edition": "Issue 074: Tom Blundell digs in while Australia fumbles 35-degree grabs, the country's supermarket app empire collectively crashes in the busiest shopping week of the year, and the royal family stages the most expensive drive-past in history",
+  "tagline": "Your 3-minute Tuesday: a Blundell century puts the Black Caps 118 in front with a 41-year series win in sight, New World/PAK'nSAVE and Spark are still wobbling under cyber attacks, and King Charles allegedly drives past Prince Andrew's house. Drama.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "sport",
+      "headline": "Beat the heat, keep the lead: a Blundell century pushes the Black Caps to within a day of a 41-year first",
+      "summary": "Tom Blundell (111 not out) rode two dropped catches to a century in sweltering 35C conditions, carrying New Zealand to 346-7 at stumps on day three, a 118-run first-innings lead, and leaving the 1-0 series leaders within sight of their first Test-series win in Australia since 1985.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "New Zealand has Australia on the ropes at the MCG and is one good day from history. On a 35-degree afternoon, Tom Blundell survived two dropped catches on 75 and 87 to grind out 111 not out, his eighth Test ton and second of the series, anchoring a 126-run stand with Daryl Mitchell (64) as New Zealand closed day three of the third Test at 346-7, a first-innings lead of 118. A sweltering Australian attack managed just two wickets across the first two sessions, and with 40C forecast for day four, the Black Caps, 1-0 up in the four-match series, can smell a first series victory on Australian soil in 41 years."
+        },
+        {
+          "kind": "banter",
+          "text": "Australia planned a scorched-earth revival to stop the 41-year drought, and instead delivered scorched cricket. On a 35-degree sauna of a day, the home attack lost every debate with the heat, and the fielders lost every debate with the ball: wicketkeeper Alex Carey grassed a nick off Blundell on 75, Travis Head put down an even easier one on 87, and you could almost see the will to live evaporate off the boundary riders. They burned through 136 overs in the field and went off looking like they had been through the spin cycle. The punch is aimed squarely at a wilting home performance and the absurd heat. Blundell, by contrast, earned every one of his 183 balls."
+        },
+        {
+          "kind": "fact",
+          "text": "Source: RNZ/Reuters 28 Dec 2026, Tom Blundell century extends Black Caps lead over Australia; cross-checked with NZ Herald, Blundell century bats Black Caps in front. Blundell scored his eighth Test century and second of the series after being dropped on 75 and 87; Daryl Mitchell made 64 in a 126-run stand. New Zealand closed at 346-7 on day three, a 118-run lead over Australia's 228 (Cummins 58; Ravindra 4-14). A 40C day four is forecast. NZ lead the series 1-0; a series win in Australia would be their first since 1985."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "The week the apps fell over: supermarkets and Spark still counting the cost of a Christmas cyber blitz",
+      "summary": "Fresh off a fortnight of high-profile breaches, NZ's digital infrastructure is limping into the holiday crush: Foodstuffs' New World, PAK'nSAVE and Four Square sites remain offline after an attempted attack on Christmas Eve, and Spark has confirmed 85,000 customers' info was accessed when its sites were briefly suspended on Boxing Day.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "It is the busiest shopping week of the year, and half the country's apps have chosen this exact moment to fall over. Foodstuffs confirmed its New World, PAK'nSAVE and Four Square websites remain down, taken offline as a precaution on Christmas Eve after malicious activity was detected, with no confirmed timeframe for restoration and a small number of pre-4pm orders unfulfilled. Separately, Spark said information from about 85,000 customers was accessed, including physical addresses for about 2,000, after its Spark and Skinny sites were briefly suspended on Boxing Day. The incidents cap a fortnight in which Woolworths, Foodstuffs, Spark, Golf NZ, HelloFresh and others also reported cyber trouble, with the NCSC recording its busiest quarter in two years."
+        },
+        {
+          "kind": "banter",
+          "text": "You know it has been a rough few weeks for New Zealand's digital life when doing the groceries is now a contact sport and hitting refresh is a legitimate form of exercise. The hackers, evidently, read the calendar and decided that the week everyone needs click-and-collect the most was the perfect time for a group project. Foodstuffs insists the stores are open and the checkouts work, which is theoretically reassuring unless your plan was to shop from the couch with the baby asleep. Meanwhile Spark is doing its best impression of a very stressful group chat: no, your bank card was not taken, but yes, somebody had a good rummage through names and addresses. The joke lands on the absurdity of the timing, never on the people in the aisles or the security teams working through the holiday."
+        },
+        {
+          "kind": "fact",
+          "text": "Source: RNZ 29 Dec 2026, New Zealand cybersecurity breaches: Tracking the hacks; cross-checked with Stuff, Around 85,000 customers' information accessed in Spark cyber breach. Foodstuffs: New World, PAK'nSAVE and Four Square sites remain offline after taking them down as a precaution on Christmas Eve; no restoration timeframe; a small number of pre-4pm Thursday online orders unfulfilled. Spark: about 85,000 customers' names, emails, phone numbers and account numbers accessed, with physical addresses for about 2,000; no card or banking details. NCSC recorded its busiest quarter in two years, about 1,700 incidents July-Sept."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "entertainment",
+      "headline": "The drive-past heard round the world: King Charles accused of snubbing Prince Andrew at Christmas",
+      "summary": "Fresh royal drama in the tinsel: King Charles has been accused of delivering an apparent snub to his brother Prince Andrew by driving within yards of his estate on Boxing Day without stopping, a day after a source said Andrew's daughters had hoped to visit their father in the spirit of Christmas.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The royal family's Christmas may be festive, but it is apparently not friction-free. King Charles has been accused of delivering an apparent fresh snub to Prince Andrew after driving within yards of his younger brother's home on Boxing Day without stopping, reports the NZ Herald. The monarch was giving his nephew Peter Phillips and his new wife Harriet a drive around the Sandringham estate, a day after leading the family to the traditional Christmas morning service at St Mary Magdalene Church. A source told the Sun that Andrew's daughters, Beatrice and Eugenie, had wanted to pay their father a short visit in the spirit of Christmas. Neither the palace nor Andrew's office has commented."
+        },
+        {
+          "kind": "banter",
+          "text": "The royal family feuding via the precise rate of one's forward motion past a relative's front gate is elite-level passive aggression, and honestly, it is hard to compete. There you are, chuckling at the idea that a king would snub his brother simply by coasting on by in a very expensive car, and then you remember that your own family Christmas was ended by someone sighing loudly at the dessert table. The monarch driving past a palace gate without stopping is essentially the world's most expensive seen on a read receipt. The punch is aimed at the machinery of royal television, the choreographed relevance of driving where the cameras can definitely see you, never at any actual family dealing with a real, unsnubbable feud of their own. It is a soap opera in a land of palaces, and we are all just here for the driveway drama."
+        },
+        {
+          "kind": "fact",
+          "text": "Source: NZ Herald / Bang Showbiz 27 Dec 2026, King Charles accused of delivering fresh snub to ex-Prince Andrew by driving past his home without stopping at Christmas. Charles, 78, was driving nephew Peter Phillips and Phillips' new wife Harriet around the estate on Boxing Day when he passed within yards of Andrew's home without stopping, per a source quoted by the Sun. The apparent snub came a day after the King led the royal family to the Christmas Day service at St Mary Magdalene Church, Sandringham. A source said Andrew's daughters wanted to visit their father in the spirit of Christmas. Neither Buckingham Palace nor a representative for Prince Andrew has commented publicly."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false,
+    "headline": "",
+    "body": "",
+    "disclosure": "",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "RNZ/Reuters 28 Dec 2026: Tom Blundell century extends Black Caps lead over Australia; cross-checked NZ Herald.",
+      "RNZ 29 Dec 2026: New Zealand cybersecurity breaches: Tracking the hacks; cross-checked Stuff.",
+      "NZ Herald / Bang Showbiz 27 Dec 2026: King Charles accused of snubbing ex-Prince Andrew.",
+      "Note: all three allowed sources reachable this run. Sober tragedies / heavy conflict skipped as sole framing: US military strike on Cuba and regional fallout, Florida mass stabbing, Ukraine strikes, Waikato River death, National Park serious incident, Arthur's Pass crash. The royal-snub story is celeb-gossip grade and its sourcing is thin (Sun via Bang Showbiz), flagged in the review."
+    ],
+    "qa_verified": true
+  }
+}
