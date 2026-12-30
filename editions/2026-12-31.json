@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-31",
+  "date": "2026-12-31",
+  "edition": "Issue 075: Sir Kane thinks the knighthood letter is a scam, the supermarkets' apps pull a six-day disappearing act in the week everyone needs groceries, and Powerball grows a 20-metre dream",
+  "tagline": "Your 3-minute New Year's Eve: Kane Williamson gets the letters he didn't see coming (literally), New World/PAK'nSAVE online is still offline while shelves are full, and a $20 million jackpot keeps the nation's plans alive for one more weekend. Good juju for 2027.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "entertainment",
+      "headline": "Sir Kane, Shihad and a former Trump insider among 182 Kiwis on the 2027 New Year Honours list",
+      "summary": "Kane Williamson becomes Sir Kane for services to cricket, Shihad's four members each get an honour, and broadcaster Suzanne Paul picks up a King's Service Medal — as 182 New Zealanders are recognised.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "The 2027 New Year Honours list is out, and it's a proper who's-who: former Black Caps captain Kane Williamson is made a Knight Companion of the New Zealand Order of Merit for services to cricket; all four members of Shihad — Jon Toogood, Phil Knight, Tom Larkin and Karl Kippenberger — each become Members of the New Zealand Order of Merit for services to music; and broadcaster Suzanne Paul receives a King's Service Medal. There are seven new knights and dames in total, among 182 recipients, including former Trump-era White House insider Chris Liddell, late parliamentary Speaker Adrian Rurawhe (posthumously), Maori business leader Traci Houpapa, and former Women's Refuge chief Dr Ang Jury."
+        },
+        {
+          "kind": "banter",
+          "text": "Our favourite detail of the whole list: Kane initially dismissed the letter telling him he was getting a knighthood as 'a scam.' Correct instinct, honestly — in 2026, the official-looking letter offering you something you never asked for usually wants your bank details. This one just wanted your dignity dressed up in a title. Watch for the follow-up email asking him to kindly verify his Sir-number."
+        },
+        {
+          "kind": "fact",
+          "text": "Per the Associated Press (31 Dec 2026): Williamson becomes New Zealand's first cricketing knight since Richard Hadlee, in recognition of a career that made him the country's leading Test run-scorer with 9,515 runs including 33 centuries, and captain of the side that won the inaugural World Test Championship in 2021. RNZ reports 182 people received honours this year (53% men, 47% women)."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "Pak'nSave and New World online shopping still offline six days after a Christmas Eve cyber incident",
+      "summary": "Foodstuffs' grocery websites remain down nearly a week after malicious activity was detected on Christmas Eve — no online orders, but shelves stocked and no sign customer data was taken.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Online shopping is still offline for Pak'nSave, New World, Four Square, Gilmours and Liquor Land as Foodstuffs works through a cyber incident first flagged on Christmas Eve. The company says it detected malicious activity and proactively took its sites down; six days later customers still can't place new online orders or modify existing ones. Foodstuffs says there's no indication customer data was accessed or taken, shelves are stocked, and supply chains are operating normally. Rival Woolworths also pulled its online shopping feature down earlier in December after a separate breach across both sides of the Tasman."
+        },
+        {
+          "kind": "banter",
+          "text": "Nothing says 'we're confident everything is running normally' quite like your entire online grocery empire being run by carrier pigeons for the busiest shopping week of the year. A spokesperson says they want to get it running again 'as quickly as possible' but need to be 'confident it's safe.' We get it — but the click-and-collect kiosks in the car park have been more reliable than the website, and that's a new low."
+        },
+        {
+          "kind": "fact",
+          "text": "Per Stuff (29 Dec 2026): Foodstuffs first revealed on Christmas Day it had detected malicious activity attempting to breach its digital infrastructure and had proactively taken sites offline. As of publication all five brand websites remained offline. A Foodstuffs spokesperson said there was no indication customer data had been accessed or taken. Woolworths took its online shopping feature down earlier in December following a cyber breach affecting stores on both sides of the Tasman."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "finance",
+      "headline": "Powerball rolls over to $20 million as New Zealand's lottery dream gets one more weekend to live",
+      "summary": "The First Division jackpot climbs to $20 million for the Saturday draw after it wasn't struck in the mid-week draw — Lotto's biggest headline of the summer run-up.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Lotto Powerball's First Division jackpot has rolled over to $20 million for Saturday's draw after no one hit it in the mid-week draw. Lotto First Division also wasn't won and will be $1 million on Saturday. One Strike player banked $200,000 with Strike Four, and 11 Lotto players each won $28,255 with Lotto Second Division. It's the kind of number that slots neatly into New Year's Eve small talk between 'what are you doing tonight?' and 'any new year resolutions?'"
+        },
+        {
+          "kind": "banter",
+          "text": "The $20 million dream arrives just in time for 2027, and we fully support your plan. Let's be honest about what that 20 million actually buys: finalising a mortgage, some sensible index funds and—if you're feeling truly unhinged this year—maybe a garage. Then everyone's favourite second question: 'you going to keep working?' Sure, after Powerball there is no working — there is only watching the weekly draw and feeling personally attacked by the rising cost of fairy bread at the supermarket that still hasn't fixed its website."
+        },
+        {
+          "kind": "fact",
+          "text": "Per Stuff (31 Dec 2026): Powerball First Division rolled over to $20 million for the Saturday draw after not being won in the mid-week draw; Lotto First Division rolls to $1 million. One Strike player won $200,000 (Strike Four) and 11 Lotto players won $28,255 (Second Division)."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": true,
+    "headline": "Starting 2027 on a better financial foot?",
+    "body": "New year, same money worries. If this edition's got you thinking about your own numbers — a savings nudge, a better rate, or just a sensible place to park that hypothetical Powerball windfall — here's a couple of starting points.",
+    "disclosure": "We may earn a commission if you buy through these links. It won't cost you more, and it keeps yeah nah news free.",
+    "items": []
+  },
+  "meta": {
+    "sources": [
+      "rnz.co.nz",
+      "stuff.co.nz",
+      "apnews.com",
+      "1news.co.nz"
+    ],
+    "qa_verified": true
+  }
+}
