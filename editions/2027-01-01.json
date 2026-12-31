@@ -1,0 +1,89 @@
+{
+  "slug": "2027-01-01",
+  "date": "2027-01-01",
+  "edition": "Issue 076: A planeload of Kiwis gets to skip New Year's Day entirely, the Police shut the door on their own server while the cyber wave keeps knocking, and cricket loses its automatic seat at the LA28 table",
+  "tagline": "Your 3-minute New Year's Day: the flight to Rarotonga that lands in 2026, NZ Police pulling applications offline after suspicious activity, and the Black Caps/White Ferns no longer on auto-pilot for the 2028 Olympics. First hangover-friendly issue of the year.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "entertainment",
+      "headline": "Back to the party: Auckland flight lets passengers celebrate New Year's Eve twice",
+      "summary": "Air New Zealand flight 946 from Auckland to Rarotonga takes off in 2027 and lands in 2026, so a planeload of passengers effectively get a second crack at New Year's Eve.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Thanks to a quirk of the international date line, Air New Zealand flight 946 from Auckland to Rarotonga will leave at 8.50am on Friday 1 January 2027 and is scheduled to land in the Cook Islands at 1.40pm on Thursday 31 December 2026. The Cook Islands sit on the other side of the date line - an imaginary boundary established in 1884 that runs mostly along the 180-degree line of longitude - which puts passengers, at least on paper, back in yesterday."
+        },
+        {
+          "kind": "banter",
+          "text": "Genuine new year, new me energy: a whole flight of people getting to quietly do 2026 over again on the way to Rarotonga. The rest of us are one coffee and two paracetamol deep into 2027, and these legends are back at the buffet. It is the only contestable New Year's cheat code left that does not require a VPN - congratulations, flight 946."
+        },
+        {
+          "kind": "fact",
+          "text": "Per Stuff (31 Dec 2026): Air New Zealand flight 946 departs Auckland 8.50am Friday 1 January 2027 and is scheduled to land in Rarotonga at 1.40pm Thursday 31 December 2026 because the Cook Islands lie on the opposite side of the international date line, an imaginary boundary established in 1884."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "tech",
+      "headline": "Suspicious activity on a NZ Police server: media reports record and vetting portal taken offline",
+      "summary": "Police pulled some applications - including a media events record and the background-vetting portal - offline as a precaution after detecting suspicious activity on a server, weeks after hackers were found to have retrieved information on Christmas Eve.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "NZ Police have taken a number of applications offline after discovering suspicious activity on one of their servers. Affected services include the Media Event Publisher, a record of reports made to police across much of the country, and the Vetting Portal, used by authorised agencies to check the backgrounds of people being considered for roles in areas like child safety and national security. Police Chief Information Officer Matt Winter called it a precautionary measure and stressed core operational systems were not affected. The move follows the revelation that hackers retrieved information from police systems on Christmas Eve."
+        },
+        {
+          "kind": "banter",
+          "text": "2027 grand plan for getting your affairs in order: move to a lovely country where even the police are running a rolling we-think-someone-is-in-the-server-hold-our-emails playbook all summer. It is the supermarket sites, the rental apps, the airports, now the literal background-check portal - the bad guys are having the most productive summer off in years."
+        },
+        {
+          "kind": "fact",
+          "text": "Per Stuff (1 Jan 2027): Police detected suspicious activity on one of their servers and took applications including the Media Event Publisher and the Vetting Portal offline as a precaution; Chief Information Officer Matt Winter said core operational systems were unaffected. This follows Stuff reporting on Christmas Eve that hackers had retrieved some information from police systems; police said the vendor and Cyber Security Centre shut down and contained the target system, but that attackers managed to retrieve some information in the interim."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "sport",
+      "headline": "Black Caps and White Ferns miss out on automatic spots for cricket's Olympics return",
+      "summary": "Neither New Zealand side gets direct entry to the LA28 Olympic cricket tournaments - the Black Caps miss out as fourth-ranked behind Australia, while the White Ferns must rely on Champions Trophy results to secure a berth.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Both New Zealand cricket teams have missed out on automatic qualification for the LA28 Olympic tournaments - cricket's return to the Games for the first time since 1900. The ICC and IOC confirmed the direct-entry nations: for the men's six-team event those are India, Australia, South Africa, Great Britain and the USA (as hosts), based on the highest-ranked eligible nation per region in the T20 world rankings at the end of 2026. New Zealand sits fourth in the world but behind third-placed Australia, leaving the Black Caps with one route left: an eight-team qualifying tournament in Bangladesh in early 2028. For the women, Australia, Great Britain, India and South Africa took the direct spots, with the White Ferns - ranked fourth - needing a strong T20 Champions Trophy next month to secure the fifth automatic berth."
+        },
+        {
+          "kind": "banter",
+          "text": "There is Olympic cricket on the horizon for the first time in 128 years and New Zealand's automatic invite has gone to someone else's letterbox again. The Black Caps have done this before - the scenic, harder, more dramatic route, where the cricket geographies throw Australia in front of you one more time. Bangladesh in 2028 and a seven-team playoff for one seat is basically finding a way to make it a compelling, slightly stressful finish anyway. Cricket at the Games has not happened since 1900, which is roughly when NZ last thought beating Australia at something seasonal would be straightforward. Eyebrows raised, coffee ready."
+        },
+        {
+          "kind": "fact",
+          "text": "Per RNZ (Jan 2027): Cricket's reported last Olympic appearance was in 1900. Men's direct-entry nations (LA28): India, Australia, South Africa, Great Britain, plus USA as hosts; places based on highest-ranked eligible nation per region in ICC T20 world rankings at end of 2026. NZ is fourth in the world T20 rankings, behind third-ranked Australia. The sixth men's spot is decided by an eight-team qualifying tournament in Bangladesh in early 2028. Women's direct entrants: Australia, Great Britain, India and South Africa (via 2026 Women's T20 World Cup performances); the fifth spot goes to the highest-ranked non-qualified team in the Women's T20I rankings after this month's Champions Trophy; the White Ferns (ranked fourth) would need to finish at or above Sri Lanka to secure it, otherwise they must win an eight-team qualifying tournament in the USA in February 2028."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": true,
+    "headline": "Making 2027 the year you actually sort your stuff?",
+    "body": "Day one of the year and our productivity is already at zero. If this edition has got you thinking about a booking to the islands, a job that needs letters of clearance, or just a savings plan for the Games flights you keep promising yourself, here are a couple of sensible starting points.",
+    "disclosure": "We may earn a commission if you buy through these links. It won't cost you more, and it keeps yeah nah news free.",
+    "items": [
+      {
+        "url": "https://www.airnewzealand.co.nz/destinations/cook-islands",
+        "label": "Air NZ to the Cook Islands",
+        "endorsement": "Fly there once, get one NYE free (dateline rules apply)."
+      }
+    ]
+  },
+  "meta": {
+    "sources": [
+      "stuff.co.nz",
+      "rnz.co.nz"
+    ],
+    "qa_verified": true
+  }
+}
