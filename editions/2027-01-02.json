@@ -1,0 +1,76 @@
+{
+  "slug": "2027-01-02",
+  "date": "2027-01-02",
+  "edition": "Issue 077: Chemist Warehouse calls 4,300 leaked card numbers a 'minor' breach, a redacted briefing says the US data deal is illegal under our law, and Grace Jale turns her 100th game into a New Year's Day comeback",
+  "tagline": "Your 3-minute hangover cure: the cyber wave knocking at more doors, the visa-free US trip quietly on the line, and an A-League Women's comeback that rescued Day One of 2027.",
+  "reading_minutes": 3,
+  "stories": [
+    {
+      "id": "s1",
+      "category": "tech",
+      "headline": "Chemist Warehouse hack: thousands of customers' card details in a 'minor' breach as the site goes dark",
+      "summary": "Chemist Warehouse took its website offline after roughly 4,300 customers in Australia and NZ had card and personal details illegally accessed, in the same week Police, Auckland Airport and Rydges confirmed their own cyber incidents.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Chemist Warehouse has taken its website down after roughly 4,300 customers in Australia and New Zealand had some personal details illegally accessed, including the last four digits and expiry dates of cards used in declined online payment attempts. The company said no personal health information was involved, that the breach was hidden in its records for several weeks, and that it was identified and shut down on 29 December. The news lands in the same festive stretch where NZ Police pulled applications offline over suspicious server activity, Auckland Airport notified about 9,400 customers of a cyber incident on its duty- and tax-free pickup service, and Rydges Hotels & Resorts confirmed guests' personal information was accessed and used in scam messages."
+        },
+        {
+          "kind": "banter",
+          "text": "Minor breach is doing a lot of heavy lifting beside the image of 4,300 people learning a stranger has the last four digits of their card - the festive tidings nobody signed up for. Somewhere a marketing team has decided that small subset is the friendliest way to describe a pile of declined-payment records. No health info, sure - but the peace of mind has left the building, and the only thing still getting the prices-you-love treatment is the website's uptime."
+        },
+        {
+          "kind": "fact",
+          "text": "Per the Chemist Warehouse statement reported by Stuff (31 Dec 2026): approximately 4,300 customers across Australia and New Zealand had some personal details illegally accessed; the company says no personal health information was involved, and the data related to declined online payment attempts including some personal information and the last four digits and expiry dates of cards used in those declined payments. Per Stuff, Auckland Airport reported a cyber incident affecting about 9,400 customers via its duty/tax-free Collection Point service, and Rydges Hotels & Resorts confirmed guest names, phone numbers, email addresses and arrival/departure dates were accessed and used in scam messages."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "politics",
+      "headline": "Visa-free US trips could be on the line as a briefing says the data-sharing deal is illegal under our law",
+      "summary": "A redacted MFAT briefing released under the OIA warns roughly 250,000 New Zealanders a year risk losing visa-free access to the US unless NZ meets Washington's deadline for an automated data-sharing border deal that officials say likely breaches NZ law.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "A heavily redacted Ministry of Foreign Affairs and Trade briefing released under the Official Information Act warns roughly 250,000 New Zealanders a year could lose visa-free access to the United States as New Zealand struggles to meet a looming deadline for the Enhanced Border Security Partnership (EBSP). The briefing, dated 16 September 2026, says legal teams across multiple agencies found the agreement would be illegal under New Zealand law, contravene the Privacy Act, and require legislative reform - and that New Zealand could not technically comply until at least 2028. Under the EBSP, Washington wants real-time automated access to NZ criminal records, fingerprints and more for people travelling to the US, with the US having required all 42 Visa Waiver Program countries to sign up by the end of 2026 or risk losing visa-free status."
+        },
+        {
+          "kind": "banter",
+          "text": "Ah, friendship - the time-honoured deal where, at the deadline, the mate asks for your fingerprints, a live feed of your criminal record and a secure real-time system you do not currently own, as a condition of keeping the old 90-day holiday. It is such a great deal that legal teams across several agencies apparently put their hands up to say: this is illegal, and we do not even have the cable for it yet. Somewhere in a capital, a very friendly diplomat is doing the math on how to hand over a lot of biometrics so Kiwis can keep flying to Disneyland without a visa."
+        },
+        {
+          "kind": "fact",
+          "text": "Per RNZ, reporting on an OIA-released MFAT briefing dated 16 September 2026: legal teams across multiple agencies found the EBSP would be illegal under NZ law, contravene the Privacy Act, and require legislative reform; NZ does not have a digital system in place that could achieve the required outcome and could not technically comply until at least 2028; roughly 250,000 New Zealanders enter the US on ESTAs annually. RNZ notes the US required all 42 Visa Waiver Program countries to sign up to the EBSP by the end of 2026 or risk losing visa-free travel status."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "sport",
+      "headline": "Grace Jale marks her 100th A-League Women cap with a double as the Phoenix beat the Jets on New Year's Day",
+      "summary": "Grace Jale scored twice in her 100th A-League Women appearance to drag Wellington Phoenix to a 2-1 comeback win over Newcastle Jets, lifting the Phoenix above defending champions Melbourne City into third.",
+      "body": [
+        {
+          "kind": "lead",
+          "text": "Grace Jale celebrated her 100th A-League Women appearance with a match-winning double as Wellington Phoenix came from behind to beat Newcastle Jets 2-1 on New Year's Day. Jale, the Phoenix's foundation player who returned to Wellington after stints with Perth and Canberra, drew the visitors level with a low drive from long range in the 39th minute and converted a penalty seven minutes into the second half. The result - the Phoenix's fifth win in six games - lifted them above defending champions Melbourne City into third place, two points behind Perth Glory and Canberra United. Their round-nine fixture against Melbourne Victory had been postponed due to extreme heat."
+        },
+        {
+          "kind": "banter",
+          "text": "Happy 100th, Grace - and thanks for making new year mean actual comeback energy instead of just a fresh gym membership we will ignore by mid-January. Half of us arrived at 2027 one goal down in a sugar coma, and Jale calmly said: penalty practice pays off, watch this. Five wins from six, a double on the big milestone, and the defending champs overtaken - the only New Year's resolution being kept here is the Phoenix's, and it lasts a full 90 minutes."
+        },
+        {
+          "kind": "fact",
+          "text": "Per the Stuff match report (1 Jan 2027): at Maitland Sports Ground, Wellington Phoenix 2 (Grace Jale 39' and 52' penalty) beat Newcastle Jets 1 (Tamar Levin 34' penalty). The win - Phoenix's fifth in six games - lifted them above defending champions Melbourne City into third place, two points behind Perth Glory and Canberra United; their round-nine match against Melbourne Victory had been postponed due to extreme heat."
+        }
+      ]
+    }
+  ],
+  "affiliate_cta": {
+    "enabled": false
+  },
+  "meta": {
+    "sources": ["stuff.co.nz", "rnz.co.nz"],
+    "qa_verified": true
+  }
+}
